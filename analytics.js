@@ -1,6 +1,6 @@
-// Analytics Configuration
+﻿// Analytics Configuration
 // Replace these placeholder IDs with your actual IDs
-const GA4_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+const GA4_MEASUREMENT_ID = 'G-WFQG6K8M2R';
 const CLARITY_PROJECT_ID = 'CLARITY_PROJECT_ID';
 
 // Google Analytics 4 (gtag.js)
