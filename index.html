@@ -4563,10 +4563,8 @@
         <li><a href="#About" data-spy="About">About</a></li>
         <li><a href="#Services" data-spy="Services">Services</a></li>
         <li><a href="how-i-work.html">How I Work</a></li>
-        <li><a href="#Projects" data-spy="Projects">Case Studies</a></li>
+        <li><a href="#Projects" data-spy="Projects">My Work</a></li>
         <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="philosophy.html">Philosophy</a></li>
-        <li><a href="#Skills" data-spy="Skills">Expertise</a></li>
       </ul>
     </nav>
     <div class="sn__actions">
@@ -4591,10 +4589,8 @@
         <li><a href="#About" data-spy="About">About</a></li>
         <li><a href="#Services" data-spy="Services">Services</a></li>
         <li><a href="how-i-work.html">How I Work</a></li>
-        <li><a href="#Projects" data-spy="Projects">Case Studies</a></li>
+        <li><a href="#Projects" data-spy="Projects">My Work</a></li>
         <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="philosophy.html">Philosophy</a></li>
-        <li><a href="#Skills" data-spy="Skills">Expertise</a></li>
       </ul>
     </nav>
     <div class="sn__drawer-actions">
@@ -4630,13 +4626,13 @@
             Let's Talk
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a href="#Projects" class="btn2 btn2--ghost btn2--lg">See case studies</a>
+          <a href="#Projects" class="btn2 btn2--ghost btn2--lg">See my work</a>
         </div>
         <ul class="hero2__proof" aria-label="Proof of work">
           <li><strong>800+</strong><span>active users</span></li>
           <li><strong>200+</strong><span>web PRs merged</span></li>
           <li><strong>60+</strong><span>iOS PRs merged</span></li>
-          <li><strong>Dec 2025→</strong><span>still owning it</span></li>
+          <li><strong>Since Dec 2025</strong><span>still owning it</span></li>
         </ul>
       </div>
 
@@ -4823,8 +4819,7 @@
         </div>
         <p class="hiw2__callout-text">One engineer. Full ownership — from a free fit call through a 3-week sprint into long-term product ownership.</p>
         <a href="how-i-work.html" class="hiw2__callout-cta">
-          See full process &amp; pricing
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          See full process and pricing
         </a>
       </div>
     </div>
@@ -4900,6 +4895,16 @@
       line-height: 1.4;
     }
     .wibf-fit li span { flex-shrink: 0; }
+    .wibf-fit__mark {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-top: .4rem;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .wibf-fit__mark--yes { background: #34d399; }
+    .wibf-fit__mark--no { background: #f87171; }
     .wibf-fit__link {
       grid-column: 1 / -1;
       text-align: center;
@@ -6092,7 +6097,7 @@
             <div class="cs2__mini-tags">
               <span>Java</span><span>React</span><span>MySQL</span><span>Nginx</span>
             </div>
-            <a href="casestudy.html" class="cs2__mini-link">View case study →</a>
+            <a href="casestudy.html" class="cs2__mini-link">View case study</a>
           </div>
         </div>
 
@@ -6121,7 +6126,7 @@
             <div class="cs2__mini-tags">
               <span>Java</span><span>Vue.js</span><span>Redis</span><span>Docker</span>
             </div>
-            <a href="pfcloud-casestudy.html" class="cs2__mini-link">View case study →</a>
+            <a href="pfcloud-casestudy.html" class="cs2__mini-link">View case study</a>
           </div>
         </div>
 
@@ -6152,7 +6157,7 @@
             <div class="cs2__mini-tags">
               <span>React</span><span>Node.js</span><span>PostgreSQL</span>
             </div>
-            <a href="qanoonbridgecasestudy.html" class="cs2__mini-link">View case study →</a>
+            <a href="qanoonbridgecasestudy.html" class="cs2__mini-link">View case study</a>
           </div>
         </div>
 
@@ -6937,20 +6942,20 @@
         <div>
           <h3>Is this a good fit?</h3>
           <ul>
-            <li><span aria-hidden="true">✅</span> You already have customers and revenue</li>
-            <li><span aria-hidden="true">✅</span> Operations run on spreadsheets and manual work</li>
-            <li><span aria-hidden="true">✅</span> You want long-term technical ownership</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--yes" aria-hidden="true"></span> You already have customers and revenue</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--yes" aria-hidden="true"></span> Operations run on spreadsheets and manual work</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--yes" aria-hidden="true"></span> You want long-term technical ownership</li>
           </ul>
         </div>
         <div>
           <h3>Not a fit</h3>
           <ul>
-            <li><span aria-hidden="true">❌</span> You want the cheapest developer</li>
-            <li><span aria-hidden="true">❌</span> You need a one-day fix</li>
-            <li><span aria-hidden="true">❌</span> You're collecting quotes from many freelancers</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--no" aria-hidden="true"></span> You want the cheapest developer</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--no" aria-hidden="true"></span> You need a one-day fix</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--no" aria-hidden="true"></span> You're collecting quotes from many freelancers</li>
           </ul>
         </div>
-        <a class="wibf-fit__link" href="how-i-work.html">See how I work →</a>
+        <a class="wibf-fit__link" href="how-i-work.html">See how I work</a>
       </div>
 
       <!-- CTA row -->
