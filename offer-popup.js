@@ -81,9 +81,9 @@
       "  </button>" +
       '  <p class="offer-popup__eyebrow">How I Work</p>' +
       '  <h2 id="offer-popup-title" class="offer-popup__title">One workflow breaking your team?</h2>' +
-      '  <p class="offer-popup__body">I fix one meaningful production problem in 3 weeks. Production Validation Sprint — Starting at $750. You see working software every week.</p>' +
+      '  <p class="offer-popup__body">I fix one meaningful production problem in 3 weeks. Production Validation Sprint, starting at $750. You see working software every week.</p>' +
       '  <div class="offer-popup__actions">' +
-      '    <a class="offer-popup__cta" href="how-i-work.html" data-offer-cta="1">Fix one broken workflow in 3 weeks — Starting at $750</a>' +
+      '    <a class="offer-popup__cta" href="how-i-work.html" data-offer-cta="1">Fix one broken workflow in 3 weeks, starting at $750</a>' +
       '    <a class="offer-popup__secondary" href="https://wa.me/923011414134?text=Hi%20Jawad%2C%20I%20want%20to%20book%20a%20Founder%20Fit%20Call." target="_blank" rel="noopener noreferrer" data-offer-cta="1">Book a Free Founder Fit Call</a>' +
       "  </div>" +
       '  <button type="button" class="offer-popup__dismiss" data-offer-close="1">Not now</button>' +
