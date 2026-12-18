@@ -24,16 +24,16 @@
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
 
-  <title>Safe AI Integration for a Field Sales CRM | Jawad Ahmad</title>
-  <meta name="description" content="How I built a guarded API so AI agents can read and write a field sales CRM at 200 actions a minute, behind payroll locks, scoped keys and an audit trail.">
+  <title>Safe AI Access for Field Sales CRM | Jawad Ahmad</title>
+  <meta name="description" content="I built a guarded API so AI agents can read and write a field sales CRM behind payroll locks, scoped keys, and an audit trail—at 200 actions/min. For US founders.">
   <meta name="keywords" content="safe AI integration CRM, AI agent API guardrails, guarded API, commission payroll CRM, AI agnostic integration, payroll lock audit trail, custom CRM developer">
   <meta name="author" content="Jawad Ahmad">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
   <link rel="canonical" href="https://jawadahmad.me/ai-api-integration-casestudy.html">
 
-  <meta property="og:title" content="Safe AI Integration for a Commission and Payroll CRM">
-  <meta property="og:description" content="AI is a guest. The rules stay yours. A guarded API case study from a custom CRM with 800+ active users.">
+  <meta property="og:title" content="Safe AI Access for Field Sales CRM | Jawad Ahmad">
+  <meta property="og:description" content="AI is a guest. The rules stay yours. Guarded API for a commission CRM with 800+ active users.">
   <meta property="og:image" content="https://jawadahmad.me/img/og/og-ai-api.jpg">
   <meta property="og:url" content="https://jawadahmad.me/ai-api-integration-casestudy.html">
   <meta property="og:type" content="article">
@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Jawad_9938">
   <meta name="twitter:creator" content="@Jawad_9938">
-  <meta name="twitter:title" content="Safe AI Integration for a Commission and Payroll CRM">
-  <meta name="twitter:description" content="AI is a guest. The rules stay yours. A guarded API case study from a custom CRM with 800+ active users.">
+  <meta name="twitter:title" content="Safe AI Access for Field Sales CRM | Jawad Ahmad">
+  <meta name="twitter:description" content="AI is a guest. The rules stay yours. Guarded API for a commission CRM with 800+ active users.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Diagram: an AI assistant goes through a guarded API, the same rules engine and an audit trail before reaching the founder's CRM data. A direct database write is blocked.">
@@ -54,28 +54,35 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Article",
+        "@type": "TechArticle",
         "@id": "https://jawadahmad.me/ai-api-integration-casestudy.html#article",
-        "headline": "Safe AI Integration for a Commission and Payroll CRM",
-        "description": "How I built a guarded API so AI agents can read and write a field sales CRM at 200 actions a minute, behind payroll locks, scoped keys and an audit trail.",
+        "headline": "Safe AI Access for Field Sales CRM",
+        "description": "I built a guarded API so AI agents can read and write a field sales CRM behind payroll locks, scoped keys, and an audit trail.",
         "image": "https://jawadahmad.me/img/ai-guest-diagram-og.png",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-18",
         "inLanguage": "en",
         "articleSection": "Case Study",
         "keywords": ["safe AI integration", "guarded API", "AI agent guardrails", "commission payroll CRM", "custom CRM", "audit trail"],
         "about": ["API integration", "AI agents", "Payroll and commission software"],
-        "author": { "@type": "Person", "name": "Jawad Ahmad", "url": "https://jawadahmad.me/" },
-        "publisher": { "@type": "Person", "name": "Jawad Ahmad", "url": "https://jawadahmad.me/" },
+        "author": { "@id": "https://jawadahmad.me/#person" },
+        "publisher": { "@id": "https://jawadahmad.me/#person" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://jawadahmad.me/ai-api-integration-casestudy.html" }
       },
       {
         "@type": "BreadcrumbList",
+        "@id": "https://jawadahmad.me/ai-api-integration-casestudy.html#breadcrumb",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jawadahmad.me/" },
           { "@type": "ListItem", "position": 2, "name": "Case Studies", "item": "https://jawadahmad.me/index.html#Projects" },
-          { "@type": "ListItem", "position": 3, "name": "Safe AI Integration", "item": "https://jawadahmad.me/ai-api-integration-casestudy.html" }
+          { "@type": "ListItem", "position": 3, "name": "Safe AI Access", "item": "https://jawadahmad.me/ai-api-integration-casestudy.html" }
         ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jawadahmad.me/#person",
+        "name": "Jawad Ahmad",
+        "url": "https://jawadahmad.me/"
       }
     ]
   }
@@ -460,6 +467,84 @@
       .cs-lightbox img { max-width: none; max-height: none; width: 1000px; border-radius: 0; flex: 0 0 auto; }
       .cs-lightbox__pan { display: block; }
     }
+
+    .cs-exec-summary {
+      max-width: 920px;
+      margin: 1.75rem auto 0;
+      padding: 1.25rem 1.5rem;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+      text-align: left;
+    }
+    .cs-exec-summary__label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 0.45rem;
+      font-weight: 600;
+    }
+    .cs-exec-summary__text {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: #e2e8f0;
+    }
+    .cs-series-strip {
+      max-width: 920px;
+      margin: 1.25rem auto 0;
+      padding: 1rem 1.25rem;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 12px;
+      text-align: left;
+    }
+    .cs-series-strip__label {
+      margin: 0 0 0.55rem;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .cs-series-strip__list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.88rem;
+    }
+    .cs-series-strip__list a {
+      color: #a5b4fc;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(165, 180, 252, 0.35);
+    }
+    .cs-series-strip__list a:hover { color: #c7d2fe; }
+    .cs-series-strip__list [aria-current="page"] {
+      color: #f8fafc;
+      border-bottom-color: transparent;
+      font-weight: 600;
+      pointer-events: none;
+    }
+    .cs-sprint-cta {
+      max-width: 720px;
+      margin: 2rem auto;
+      text-align: center;
+      font-size: 1.05rem;
+      line-height: 1.55;
+      color: #cbd5e1;
+    }
+    .cs-sprint-cta a {
+      color: #34d399;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(52, 211, 153, 0.4);
+    }
+    .cs-sprint-cta a:hover { border-bottom-color: #34d399; }
   </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFQG6K8M2R"></script>
   <link rel="stylesheet" href="footer.css" />
@@ -486,6 +571,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#About">About</a></li>
         <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
         <li><a href="index.html#Projects" aria-current="page">Case Studies</a></li>
         <li><a href="blogs.html">Blogs</a></li>
         <li><a href="philosophy.html">Philosophy</a></li>
@@ -513,6 +599,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#About">About</a></li>
         <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
         <li><a href="index.html#Projects" aria-current="page">Case Studies</a></li>
         <li><a href="blogs.html">Blogs</a></li>
         <li><a href="philosophy.html">Philosophy</a></li>
@@ -594,6 +681,21 @@
       </div>
     </div>
   </section>
+
+  <div class="cs-exec-summary" role="note" aria-label="Executive summary">
+    <span class="cs-exec-summary__label">Executive Summary</span>
+    <p class="cs-exec-summary__text">The founder needed outside software and AI agents to talk to a live commission CRM without risking payroll. I built a guarded API with scoped keys, rate limits, company write switches, and the same pay locks as the app. Outcome: AI can help at 200 actions/min while rules and audit trails stay in the system.</p>
+  </div>
+
+  <nav class="cs-series-strip" aria-label="Field sales system chapters">
+    <p class="cs-series-strip__label">One production system, 4 chapters: 1 Platform · 2 Commission &amp; Payroll · 3 Safe AI Access · 4 Offline iOS App</p>
+    <ol class="cs-series-strip__list">
+      <li><a href="salesplateformcasestudy.html">1 Platform</a></li>
+      <li><a href="sales-finance-casestudy.html">2 Commission &amp; Payroll</a></li>
+      <li><a href="ai-api-integration-casestudy.html" aria-current="page">3 Safe AI Access</a></li>
+      <li><a href="ios-offline-sync-casestudy.html">4 Offline iOS App</a></li>
+    </ol>
+  </nav>
 
   <div class="case-content">
 
@@ -910,6 +1012,11 @@ Human only, never through the API:
       </p>
     </section>
 
+    <p class="cs-sprint-cta">
+      Have one workflow bottleneck to fix first?<br>
+      <a href="how-i-work.html">See how my 3-week Production Validation Sprint works →</a>
+    </p>
+
     <div class="case-cta-section">
       <h3>Want AI in Your CRM Without Risking Payroll?</h3>
       <p>If you are thinking about plugging an AI agent into your CRM, or you already have, I would love to look at how it writes to your data. Tell me what your system is and what you want the AI to do. I will tell you honestly where the risk is and what I would lock down first.</p>
@@ -1029,6 +1136,7 @@ Human only, never through the API:
       <div class="footer-column">
         <h4>Work With Me</h4>
         <ul class="footer-links">
+          <li><a href="how-i-work.html">How I Work</a></li>
           <li><a href="index.html#Contact">Book a Strategy Call</a></li>
           <li><a href="Jawad Ahmad CV.pdf" download>Download Business Profile</a></li>
           <li><a href="salesplateformcasestudy.html">View Case Studies</a></li>
