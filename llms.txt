@@ -10,7 +10,7 @@ The stack I ship with is Next.js, TypeScript, Supabase and PostgreSQL, and React
 
 ## How I Work
 
-- [How I Work](https://jawadahmad.me/how-i-work.html): Four stages — free Founder Fit Call (30–45 min), Production Validation Sprint (fix one broken workflow in 3 weeks, starting at $750), Mutual Decision, then Monthly Product Ownership scoped by product stage (Starter / Growing / Scaling). Solo engineer voice throughout.
+- [How I Work](https://jawadahmad.me/how-i-work.html): Four stages: free Founder Fit Call (30–45 min), Production Validation Sprint (fix one broken workflow in 3 weeks, starting at $750), Mutual Decision, then Monthly Product Ownership scoped by product stage (Starter / Growing / Scaling). Solo engineer voice throughout.
 
 ## Case studies
 

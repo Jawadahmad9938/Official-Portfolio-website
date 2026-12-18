@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
 
   <title>QanoonBridge Legal-Tech SaaS Case Study | Jawad Ahmad</title>
-  <meta name="description" content="I designed and built a multi-tenant legal-tech SaaS with geofenced lawyer matching, RBAC dashboards, and structured case lifecycles—end to end as a final-year project.">
+  <meta name="description" content="I designed and built a multi-tenant legal-tech SaaS with geofenced lawyer matching, RBAC dashboards, and structured case lifecycles, end to end as a final-year project.">
   <meta name="keywords" content="QanoonBridge, legal tech, multi-tenant legal platform, RBAC dashboard, geofencing lawyer matching, legal aid platform, final year project, react node postgresql, lawyer case management system, citizen lawyer platform, legal SaaS, Jawad Ahmad, full stack developer">
   <meta name="author" content="Jawad Ahmad">
   <meta name="robots" content="index, follow">
@@ -28,11 +28,11 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="QanoonBridge Legal-Tech SaaS Case Study | Jawad Ahmad">
-  <meta property="og:description" content="Multi-tenant legal-tech SaaS: geofenced matching, RBAC, tenant isolation, structured case lifecycles—built end to end.">
+  <meta property="og:description" content="Multi-tenant legal-tech SaaS: geofenced matching, RBAC, tenant isolation, structured case lifecycles, built end to end.">
   <meta property="og:url" content="https://jawadahmad.me/qanoonbridgecasestudy.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://jawadahmad.me/img/og/og-qanoonbridge.jpg">
-  <meta property="og:site_name" content="Jawad Ahmad — Full Stack Developer">
+  <meta property="og:site_name" content="Jawad Ahmad: Full Stack Developer">
   <meta property="article:author" content="Jawad Ahmad">
   <meta property="article:tag" content="Legal Tech, Multi-Tenant SaaS, RBAC">
 
@@ -1052,7 +1052,7 @@
         Citizens and <span>Justice.</span>
       </h1>
       <p class="cs-hero__sub">
-        QanoonBridge is a multi-tenant legal-aid platform that matches citizens with verified lawyers by area — built from a blank repo to a fully role-based, geofenced dashboard system as my final year graduation project.
+        QanoonBridge is a multi-tenant legal-aid platform that matches citizens with verified lawyers by area, built from a blank repo to a fully role-based, geofenced dashboard system as my final year graduation project.
       </p>
       <div class="cs-hero__metrics">
         <div class="metric">
@@ -1077,7 +1077,7 @@
 
   <div class="cs-exec-summary" role="note" aria-label="Executive summary">
     <span class="cs-exec-summary__label">Executive Summary</span>
-    <p class="cs-exec-summary__text">Citizens needed a structured way to reach verified lawyers nearby—not a generic directory. I designed a multi-tenant legal-aid SaaS with four RBAC dashboards, geofenced matching, and tenant-isolated PostgreSQL. Outcome: a complete role-based case lifecycle platform built end to end as my final-year project.</p>
+    <p class="cs-exec-summary__text">Citizens needed a structured way to reach verified lawyers nearby, not a generic directory. I designed a multi-tenant legal-aid SaaS with four RBAC dashboards, geofenced matching, and tenant-isolated PostgreSQL. Outcome: a complete role-based case lifecycle platform built end to end as my final-year project.</p>
   </div>
 
 <!-- BODY -->
@@ -1085,24 +1085,24 @@
 
     <!-- ORIGIN -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 01 — Origin</div>
+      <div class="cs-section__label">Chapter 01: Origin</div>
       <h2 class="cs-section__title">A justice problem, not just a software problem.</h2>
 
       <p class="cs-story">
-        Access to legal help is unevenly distributed. Citizens in smaller cities and districts often don't know a single lawyer who handles their kind of case, and legal aid organizations have no structured way to route the right case to the right professional — nearby, verified, and available.
+        Access to legal help is unevenly distributed. Citizens in smaller cities and districts often don't know a single lawyer who handles their kind of case, and legal aid organizations have no structured way to route the right case to the right professional: nearby, verified, and available.
       </p>
 
       <p class="cs-text">
-        I wanted my final year project to be more than a CRUD app with a login page. I wanted to build something with real architectural weight: a system that could actually be handed to a law firm or an NGO and operate as a product, not a demo. That decision shaped everything that followed — multi-tenancy instead of a single hardcoded organization, granular role-based access instead of an "admin flag," and a real geographic matching engine instead of a static lawyer directory.
+        I wanted my final year project to be more than a CRUD app with a login page. I wanted to build something with real architectural weight: a system that could actually be handed to a law firm or an NGO and operate as a product, not a demo. That decision shaped everything that followed: multi-tenancy instead of a single hardcoded organization, granular role-based access instead of an "admin flag," and a real geographic matching engine instead of a static lawyer directory.
       </p>
 
       <div class="cs-callout">
         <div class="cs-callout__text">"The goal wasn't to simulate a legal platform. It was to design the actual data model, access rules, and matching logic a real legal-aid organization would need on day one."</div>
-        <div class="cs-callout__attr">— Framing decision made before writing a single line of code</div>
+        <div class="cs-callout__attr">Framing decision made before writing a single line of code</div>
       </div>
 
       <p class="cs-text">
-        That meant starting with architecture decisions most student projects skip entirely: how does one platform serve many independent organizations without leaking data between them? How do four very different user types — citizens, lawyers, admins, and a super admin — share one codebase without stepping on each other's permissions? And how does "nearby" get defined precisely enough to be useful in a country where "nearby" can mean a different city, district, or province depending on where you stand?
+        That meant starting with architecture decisions most student projects skip entirely: how does one platform serve many independent organizations without leaking data between them? How do four very different user types (citizens, lawyers, admins, and a super admin) share one codebase without stepping on each other's permissions? And how does "nearby" get defined precisely enough to be useful in a country where "nearby" can mean a different city, district, or province depending on where you stand?
       </p>
     </section>
 
@@ -1110,7 +1110,7 @@
 
     <!-- PROBLEM SPACE -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 02 — The Problem</div>
+      <div class="cs-section__label">Chapter 02: The Problem</div>
       <h2 class="cs-section__title">Legal aid matching is a routing problem in disguise.</h2>
 
       <p class="cs-text">
@@ -1123,7 +1123,7 @@
           <ul class="cs-compare__list cs-compare__list--bad">
             <li>Citizens search social media or ask around for "a lawyer"</li>
             <li>No way to verify a lawyer's credentials before contact</li>
-            <li>No structured intake — details get lost between phone calls</li>
+            <li>No structured intake: details get lost between phone calls</li>
             <li>Cases assigned by whoever happens to be free, not by area or specialty</li>
             <li>NGOs handling similar cases across districts never see the pattern</li>
             <li>No audit trail of who touched a case or when</li>
@@ -1149,7 +1149,7 @@
 
     <!-- BUILD TIMELINE -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 03 — The Build</div>
+      <div class="cs-section__label">Chapter 03: The Build</div>
       <h2 class="cs-section__title">From schema design to a working four-role platform.</h2>
 
       <p class="cs-text">
@@ -1160,25 +1160,25 @@
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 1 — Foundation</div>
+          <div class="cs-timeline__month">Phase 1: Foundation</div>
           <div class="cs-timeline__title">Multi-Tenant Schema & Environment Setup</div>
           <div class="cs-timeline__body">
-            Scaffolded the React (Vite) frontend and Node.js/Express backend as separate workspaces. Designed the PostgreSQL schema around a shared-database, tenant-column isolation strategy — every table carries a <code>tenant_id</code>, scoped automatically through middleware rather than trusted to individual queries. Seeded default roles, permissions, a demo tenant, and the country's geographic zones (province → division → district → city).
+            Scaffolded the React (Vite) frontend and Node.js/Express backend as separate workspaces. Designed the PostgreSQL schema around a shared-database, tenant-column isolation strategy: every table carries a <code>tenant_id</code>, scoped automatically through middleware rather than trusted to individual queries. Seeded default roles, permissions, a demo tenant, and the country's geographic zones (province → division → district → city).
           </div>
         </div>
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 2 — Auth & RBAC</div>
+          <div class="cs-timeline__month">Phase 2: Auth & RBAC</div>
           <div class="cs-timeline__title">Permission System That Lives in the Database</div>
           <div class="cs-timeline__body">
-            Built JWT-based auth with access and refresh tokens, a tenant-resolver middleware that injects tenant context on every request, and an RBAC guard that checks permissions dynamically through a <code>roles → role_permissions → permissions</code> mapping table — so granting a new capability to a role never requires a code deploy. Wired up protected routes on the frontend with role-aware redirects.
+            Built JWT-based auth with access and refresh tokens, a tenant-resolver middleware that injects tenant context on every request, and an RBAC guard that checks permissions dynamically through a <code>roles → role_permissions → permissions</code> mapping table, so granting a new capability to a role never requires a code deploy. Wired up protected routes on the frontend with role-aware redirects.
           </div>
         </div>
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 3 — Citizen Module</div>
+          <div class="cs-timeline__month">Phase 3: Citizen Module</div>
           <div class="cs-timeline__title">Case Submission & Location Capture</div>
           <div class="cs-timeline__body">
             Built the citizen dashboard: a multi-step case submission form capturing category, description, priority, and location (city, district, province, optional coordinates). Added case tracking with a visual status timeline, document upload for evidence, and a nearby-lawyers view so citizens can see who's likely to pick up their case before an admin even assigns it.
@@ -1187,16 +1187,16 @@
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 4 — Lawyer Module</div>
+          <div class="cs-timeline__month">Phase 4: Lawyer Module</div>
           <div class="cs-timeline__title">Verification, Service Areas & Case Pickup</div>
           <div class="cs-timeline__body">
-            Lawyers register with bar license, specialization, and experience, then sit in a "pending verification" state until an admin approves them. Built service-area registration — primary city/district/province plus optional additional cities and a max travel radius — and an available-cases view filtered by the lawyer's own coverage zone, ranked by proximity and specialization match.
+            Lawyers register with bar license, specialization, and experience, then sit in a "pending verification" state until an admin approves them. Built service-area registration (primary city/district/province plus optional additional cities and a max travel radius) and an available-cases view filtered by the lawyer's own coverage zone, ranked by proximity and specialization match.
           </div>
         </div>
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 5 — Admin Module</div>
+          <div class="cs-timeline__month">Phase 5: Admin Module</div>
           <div class="cs-timeline__title">Verification Queues, Aggregation & Coverage Maps</div>
           <div class="cs-timeline__body">
             Built the tenant-admin dashboard: lawyer verification queue, full case oversight table with bulk actions, case aggregation (grouping similar cases by region under a lead lawyer), a lawyer-distribution coverage view to spot gaps in geographic coverage, and a searchable audit-log viewer for every sensitive action taken in the tenant.
@@ -1205,19 +1205,19 @@
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 6 — Super Admin Module</div>
+          <div class="cs-timeline__month">Phase 6: Super Admin Module</div>
           <div class="cs-timeline__title">Platform-Wide Tenant Management</div>
           <div class="cs-timeline__body">
-            The layer above every tenant: create and suspend organizations, manage plans, oversee users across tenants, and view platform-wide geographic analytics — which regions have citizen demand but no verified lawyer coverage yet.
+            The layer above every tenant: create and suspend organizations, manage plans, oversee users across tenants, and view platform-wide geographic analytics: which regions have citizen demand but no verified lawyer coverage yet.
           </div>
         </div>
 
         <div class="cs-timeline__item">
           <div class="cs-timeline__dot"></div>
-          <div class="cs-timeline__month">Phase 7 — Polish & Hardening</div>
+          <div class="cs-timeline__month">Phase 7: Polish & Hardening</div>
           <div class="cs-timeline__title">Security Pass & Case Lifecycle Testing</div>
           <div class="cs-timeline__body">
-            Ran the platform through its own security checklist: bcrypt password hashing, httpOnly refresh tokens, rate-limited auth endpoints, Helmet security headers, and — most importantly — a dedicated pass verifying tenant isolation on every single query path, not just the obvious ones.
+            Ran the platform through its own security checklist: bcrypt password hashing, httpOnly refresh tokens, rate-limited auth endpoints, Helmet security headers, and, most importantly, a dedicated pass verifying tenant isolation on every single query path, not just the obvious ones.
           </div>
         </div>
 
@@ -1228,11 +1228,11 @@
 
     <!-- DASHBOARD SCREENSHOTS -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 04 — The Dashboards</div>
+      <div class="cs-section__label">Chapter 04: The Dashboards</div>
       <h2 class="cs-section__title">One platform, four very different experiences.</h2>
 
       <p class="cs-text">
-        Every role sees a dashboard shaped around what they're actually trying to do — a citizen tracking a single case, a lawyer scanning nearby opportunities, an admin running a whole tenant, or a super admin watching the entire platform. <em>Screenshots below are placeholders — drop in your real dashboard captures here for each role.</em>
+        Every role sees a dashboard shaped around what they're actually trying to do: a citizen tracking a single case, a lawyer scanning nearby opportunities, an admin running a whole tenant, or a super admin watching the entire platform. <em>Screenshots below are placeholders; drop in your real dashboard captures here for each role.</em>
       </p>
 
       <div class="cs-shot-grid">
@@ -1242,12 +1242,12 @@
             <div class="cs-shot__bar"></div>
           </div>
           <div class="cs-shot__frame">
-            <img src="img/signin_qanoonbridge.png" alt="QanoonBridge sign-in screen — tenant-aware login portal" loading="lazy" />
+            <img src="img/signin_qanoonbridge.png" alt="QanoonBridge sign-in screen: tenant-aware login portal" loading="lazy" />
           </div>
           <div class="cs-shot__caption">
             <div class="cs-shot__role">Authentication</div>
             <div class="cs-shot__title">Secure Legal Portal Sign-In</div>
-            <div class="cs-shot__desc">Tenant-aware login portal — the entry point for all four roles: citizen, lawyer, admin, and super admin.</div>
+            <div class="cs-shot__desc">Tenant-aware login portal: the entry point for all four roles: citizen, lawyer, admin, and super admin.</div>
           </div>
         </div>
 
@@ -1257,7 +1257,7 @@
             <div class="cs-shot__bar"></div>
           </div>
           <div class="cs-shot__frame">
-            <img src="img/citizen.png" alt="QanoonBridge citizen dashboard — case tracker and nearby lawyers" loading="lazy" />
+            <img src="img/citizen.png" alt="QanoonBridge citizen dashboard: case tracker and nearby lawyers" loading="lazy" />
           </div>
           <div class="cs-shot__caption">
             <div class="cs-shot__role">Citizen</div>
@@ -1272,7 +1272,7 @@
             <div class="cs-shot__bar"></div>
           </div>
           <div class="cs-shot__frame">
-            <img src="img/Available Cases & Service Areas.png" alt="QanoonBridge lawyer dashboard — available cases filtered by service area" loading="lazy" />
+            <img src="img/Available Cases & Service Areas.png" alt="QanoonBridge lawyer dashboard: available cases filtered by service area" loading="lazy" />
           </div>
           <div class="cs-shot__caption">
             <div class="cs-shot__role">Lawyer</div>
@@ -1287,7 +1287,7 @@
             <div class="cs-shot__bar"></div>
           </div>
           <div class="cs-shot__frame">
-            <img src="img/Tenant Analytics & Lawyer Verification.png" alt="QanoonBridge admin dashboard — lawyer verification queue and tenant analytics" loading="lazy" />
+            <img src="img/Tenant Analytics & Lawyer Verification.png" alt="QanoonBridge admin dashboard: lawyer verification queue and tenant analytics" loading="lazy" />
           </div>
           <div class="cs-shot__caption">
             <div class="cs-shot__role">Admin</div>
@@ -1302,7 +1302,7 @@
             <div class="cs-shot__bar"></div>
           </div>
           <div class="cs-shot__frame">
-            <img src="img/Case Aggregation by Category & Region.png" alt="QanoonBridge admin case aggregation view — grouped by category and region" loading="lazy" />
+            <img src="img/Case Aggregation by Category & Region.png" alt="QanoonBridge admin case aggregation view: grouped by category and region" loading="lazy" />
           </div>
           <div class="cs-shot__caption">
             <div class="cs-shot__role">Admin</div>
@@ -1317,7 +1317,7 @@
             <div class="cs-shot__bar"></div>
           </div>
           <div class="cs-shot__frame">
-            <img src="img/Tenant Management & Platform Analytics.png" alt="QanoonBridge super admin dashboard — platform-wide tenant management and analytics" loading="lazy" />
+            <img src="img/Tenant Management & Platform Analytics.png" alt="QanoonBridge super admin dashboard: platform-wide tenant management and analytics" loading="lazy" />
           </div>
           <div class="cs-shot__caption">
             <div class="cs-shot__role">Super Admin</div>
@@ -1332,11 +1332,11 @@
 
     <!-- ROLE MATRIX -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 05 — Access Control</div>
+      <div class="cs-section__label">Chapter 05: Access Control</div>
       <h2 class="cs-section__title">Permissions designed at the data layer, not the UI layer.</h2>
 
       <p class="cs-text">
-        The temptation in a student project is to hide an admin button behind an <code>if (user.isAdmin)</code> check and call it RBAC. QanoonBridge stores permissions as data — a <code>role_permissions</code> mapping table joined against granular <code>resource.action</code> permissions — so the same middleware enforces access identically whether the request comes from the web app, a future mobile client, or a direct API call.
+        The temptation in a student project is to hide an admin button behind an <code>if (user.isAdmin)</code> check and call it RBAC. QanoonBridge stores permissions as data: a <code>role_permissions</code> mapping table joined against granular <code>resource.action</code> permissions, so the same middleware enforces access identically whether the request comes from the web app, a future mobile client, or a direct API call.
       </p>
 
       <div class="cs-matrix">
@@ -1345,18 +1345,18 @@
             <tr><th>Permission</th><th>Citizen</th><th>Lawyer</th><th>Admin</th><th>Super Admin</th></tr>
           </thead>
           <tbody>
-            <tr><td>Submit a case</td><td class="yes">✓</td><td class="no">—</td><td class="no">—</td><td class="no">—</td></tr>
-            <tr><td>Browse available cases</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Verify lawyers</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Aggregate cases by region</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Manage tenants</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
-            <tr><td>View platform-wide analytics</td><td class="no">—</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+            <tr><td>Submit a case</td><td class="yes">✓</td><td class="no">-</td><td class="no">-</td><td class="no">-</td></tr>
+            <tr><td>Browse available cases</td><td class="no">-</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Verify lawyers</td><td class="no">-</td><td class="no">-</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Aggregate cases by region</td><td class="no">-</td><td class="no">-</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Manage tenants</td><td class="no">-</td><td class="no">-</td><td class="no">-</td><td class="yes">✓</td></tr>
+            <tr><td>View platform-wide analytics</td><td class="no">-</td><td class="no">-</td><td class="no">-</td><td class="yes">✓</td></tr>
           </tbody>
         </table>
       </div>
 
       <p class="cs-text">
-        Every table in the schema — cases, documents, comments, aggregations, audit logs — also carries its own <code>tenant_id</code>, so isolation isn't a single filter you can forget to add; it's structurally present at every join.
+        Every table in the schema (cases, documents, comments, aggregations, audit logs) also carries its own <code>tenant_id</code>, so isolation isn't a single filter you can forget to add; it's structurally present at every join.
       </p>
     </section>
 
@@ -1364,11 +1364,11 @@
 
     <!-- GEOFENCING DEEP DIVE -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 06 — Architecture Deep Dive</div>
+      <div class="cs-section__label">Chapter 06: Architecture Deep Dive</div>
       <h2 class="cs-section__title">The matching engine: how "nearby" actually gets decided.</h2>
 
       <p class="cs-text">
-        The most interesting engineering problem in this project wasn't CRUD — it was ranking. When a citizen submits a case, the system has to decide, in order, which lawyers are worth suggesting first, using imperfect and sometimes incomplete location data.
+        The most interesting engineering problem in this project wasn't CRUD; it was ranking. When a citizen submits a case, the system has to decide, in order, which lawyers are worth suggesting first, using imperfect and sometimes incomplete location data.
       </p>
 
       <div class="cs-arch">
@@ -1393,13 +1393,13 @@ Citizen submits case (city, district, province, category)
       </div>
 
       <p class="cs-text">
-        The tricky part wasn't the Haversine formula — it was designing for the common case where coordinates <em>aren't</em> available. Most citizens filing a case from a small town supply a city name, not GPS coordinates. So the ranking had to degrade gracefully through a zone hierarchy — city → district → division → province — rather than assuming precise coordinates would always exist. I modeled that as a separate <code>geographic_zones</code> reference table seeded with the country's actual province/division/district/city structure, so text-based location matching stays reliable even without coordinates.
+        The tricky part wasn't the Haversine formula; it was designing for the common case where coordinates <em>aren't</em> available. Most citizens filing a case from a small town supply a city name, not GPS coordinates. So the ranking had to degrade gracefully through a zone hierarchy (city → district → division → province) rather than assuming precise coordinates would always exist. I modeled that as a separate <code>geographic_zones</code> reference table seeded with the country's actual province/division/district/city structure, so text-based location matching stays reliable even without coordinates.
       </p>
 
       <div class="cs-banner">
         <span class="cs-banner__icon"><i class="fas fa-lightbulb"></i></span>
         <div class="cs-banner__text">
-          <strong>Lesson:</strong> Geofencing in a real-world dataset isn't a distance formula — it's a fallback chain. The formula only fires once every cheaper, more common signal has been exhausted.
+          <strong>Lesson:</strong> Geofencing in a real-world dataset isn't a distance formula; it's a fallback chain. The formula only fires once every cheaper, more common signal has been exhausted.
         </div>
       </div>
     </section>
@@ -1408,17 +1408,17 @@ Citizen submits case (city, district, province, category)
 
     <!-- CASE LIFECYCLE -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 07 — Workflow Design</div>
+      <div class="cs-section__label">Chapter 07: Workflow Design</div>
       <h2 class="cs-section__title">A case is never just "open" or "closed."</h2>
 
       <p class="cs-text">
-        Early versions of the schema had a three-state case status: submitted, in progress, resolved. It fell apart the moment I mapped it against how legal aid organizations actually work — cases get rejected as duplicates, get grouped with similar cases before a lawyer ever sees them individually, and sometimes get filed as part of a batch rather than resolved one by one.
+        Early versions of the schema had a three-state case status: submitted, in progress, resolved. It fell apart the moment I mapped it against how legal aid organizations actually work: cases get rejected as duplicates, get grouped with similar cases before a lawyer ever sees them individually, and sometimes get filed as part of a batch rather than resolved one by one.
       </p>
 
       <div class="cs-features">
         <div class="cs-feature">
           <div class="cs-feature__title">Submitted → Under Review</div>
-          <div class="cs-feature__body">Every case lands in a review queue before it's visible to any lawyer — filtering spam and duplicates at the source.</div>
+          <div class="cs-feature__body">Every case lands in a review queue before it's visible to any lawyer, filtering spam and duplicates at the source.</div>
         </div>
         <div class="cs-feature">
           <div class="cs-feature__title">Validated → Assigned</div>
@@ -1435,7 +1435,7 @@ Citizen submits case (city, district, province, category)
       </div>
 
       <p class="cs-text">
-        Modeling this as a proper state machine — with explicit transition rules for who can move a case from one status to the next — meant the frontend never has to guess what actions are valid. The backend simply refuses any transition that isn't in the allowed table.
+        Modeling this as a proper state machine, with explicit transition rules for who can move a case from one status to the next, meant the frontend never has to guess what actions are valid. The backend simply refuses any transition that isn't in the allowed table.
       </p>
     </section>
 
@@ -1443,7 +1443,7 @@ Citizen submits case (city, district, province, category)
 
     <!-- TECH STACK -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 08 — Technology</div>
+      <div class="cs-section__label">Chapter 08: Technology</div>
       <h2 class="cs-section__title">The stack behind the platform.</h2>
 
       <div class="cs-tech-grid">
@@ -1497,7 +1497,7 @@ Citizen submits case (city, district, province, category)
 
     <!-- HARD PROBLEMS -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 09 — Hard Problems</div>
+      <div class="cs-section__label">Chapter 09: Hard Problems</div>
       <h2 class="cs-section__title">Where the design actually got tested.</h2>
 
       <div class="cs-ps">
@@ -1505,7 +1505,7 @@ Citizen submits case (city, district, province, category)
         <div class="cs-ps__item">
           <div class="cs-ps__problem">
             <div class="cs-ps__head cs-ps__head--p">Problem</div>
-            <div class="cs-ps__body"><strong>Tenant leakage risk in joined queries.</strong> Early versions scoped <code>tenant_id</code> correctly on the primary table of a query but missed it on joined tables — a case-comments query, for instance, filtered cases by tenant but not the comments themselves, which is exactly the kind of gap that looks fine until a second tenant is added.</div>
+            <div class="cs-ps__body"><strong>Tenant leakage risk in joined queries.</strong> Early versions scoped <code>tenant_id</code> correctly on the primary table of a query but missed it on joined tables: a case-comments query, for instance, filtered cases by tenant but not the comments themselves, which is exactly the kind of gap that looks fine until a second tenant is added.</div>
           </div>
           <div class="cs-ps__solution">
             <div class="cs-ps__head cs-ps__head--s">Solution</div>
@@ -1527,7 +1527,7 @@ Citizen submits case (city, district, province, category)
         <div class="cs-ps__item">
           <div class="cs-ps__problem">
             <div class="cs-ps__head cs-ps__head--p">Problem</div>
-            <div class="cs-ps__body"><strong>Permission checks scattered across route handlers.</strong> Early on, individual routes each re-implemented their own "is this user allowed" logic, which meant a new permission had to be wired into multiple places by hand — and was easy to get inconsistent.</div>
+            <div class="cs-ps__body"><strong>Permission checks scattered across route handlers.</strong> Early on, individual routes each re-implemented their own "is this user allowed" logic, which meant a new permission had to be wired into multiple places by hand, and was easy to get inconsistent.</div>
           </div>
           <div class="cs-ps__solution">
             <div class="cs-ps__head cs-ps__head--s">Solution</div>
@@ -1552,13 +1552,13 @@ Citizen submits case (city, district, province, category)
 
     <!-- SCOPE OWNED -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 10 — Scope</div>
+      <div class="cs-section__label">Chapter 10: Scope</div>
       <h2 class="cs-section__title">Full ownership, start to finish.</h2>
 
       <div class="cs-features">
         <div class="cs-feature">
           <div class="cs-feature__title"> System Design</div>
-          <div class="cs-feature__body">Multi-tenant data model, RBAC schema, geofencing strategy, and case lifecycle state machine — designed before any UI work began.</div>
+          <div class="cs-feature__body">Multi-tenant data model, RBAC schema, geofencing strategy, and case lifecycle state machine, designed before any UI work began.</div>
         </div>
         <div class="cs-feature">
           <div class="cs-feature__title"> Frontend</div>
@@ -1587,28 +1587,28 @@ Citizen submits case (city, district, province, category)
 
     <!-- LESSONS -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 11 — Lessons</div>
+      <div class="cs-section__label">Chapter 11: Lessons</div>
       <h2 class="cs-section__title">What building this taught me about real systems.</h2>
 
       <h3 class="cs-section__title--sm">1. Isolation is a property of every query, not a feature.</h3>
-      <p class="cs-text">Multi-tenancy isn't a checkbox you add once — it's a discipline you apply to every single table and every single join, forever. The moment you treat it as "done," it's the moment a leak slips through.</p>
+      <p class="cs-text">Multi-tenancy isn't a checkbox you add once; it's a discipline you apply to every single table and every single join, forever. The moment you treat it as "done," it's the moment a leak slips through.</p>
 
       <h3 class="cs-section__title--sm">2. Permissions belong in data, not in code.</h3>
       <p class="cs-text">Hard-coded role checks feel faster to write on day one and become a liability by week three. Storing permissions as rows means the system can grow new roles and capabilities without a redeploy.</p>
 
       <h3 class="cs-section__title--sm">3. "Nearby" needs a fallback chain, not a formula.</h3>
-      <p class="cs-text">Precise geolocation is the exception, not the rule, in real-world data. Designing the degraded path — city, then district, then province — mattered more than the distance math itself.</p>
+      <p class="cs-text">Precise geolocation is the exception, not the rule, in real-world data. Designing the degraded path (city, then district, then province) mattered more than the distance math itself.</p>
 
       <h3 class="cs-section__title--sm">4. A workflow is a state machine, whether you draw it that way or not.</h3>
-      <p class="cs-text">Cases don't move linearly from open to closed. Modeling the actual branches — rejected, aggregated, filed — up front saved me from a rewrite later.</p>
+      <p class="cs-text">Cases don't move linearly from open to closed. Modeling the actual branches (rejected, aggregated, filed) up front saved me from a rewrite later.</p>
     </section>
 
     <hr class="cs-divider">
 
     <!-- BUSINESS / IMPACT -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 12 — Why It Matters</div>
-      <h2 class="cs-section__title">Beyond the grade — a platform an NGO could actually use.</h2>
+      <div class="cs-section__label">Chapter 12: Why It Matters</div>
+      <h2 class="cs-section__title">Beyond the grade: a platform an NGO could actually use.</h2>
 
       <div class="cs-features">
         <div class="cs-feature">
@@ -1617,7 +1617,7 @@ Citizen submits case (city, district, province, category)
         </div>
         <div class="cs-feature">
           <div class="cs-feature__title">Structured Intake</div>
-          <div class="cs-feature__body">Every case arrives with category, priority, and location — no details lost between a phone call and a spreadsheet.</div>
+          <div class="cs-feature__body">Every case arrives with category, priority, and location; no details lost between a phone call and a spreadsheet.</div>
         </div>
         <div class="cs-feature">
           <div class="cs-feature__title">Scalable to Many Organizations</div>
@@ -1625,7 +1625,7 @@ Citizen submits case (city, district, province, category)
         </div>
         <div class="cs-feature">
           <div class="cs-feature__title">Coverage Visibility</div>
-          <div class="cs-feature__body">Admins and the platform owner can see exactly where verified legal help is thin — a first step toward closing real access gaps.</div>
+          <div class="cs-feature__body">Admins and the platform owner can see exactly where verified legal help is thin: a first step toward closing real access gaps.</div>
         </div>
       </div>
     </section>
@@ -1634,15 +1634,15 @@ Citizen submits case (city, district, province, category)
 
     <!-- CLOSING -->
     <section class="cs-section">
-      <div class="cs-section__label">Chapter 13 — Reflection</div>
+      <div class="cs-section__label">Chapter 13: Reflection</div>
       <h2 class="cs-section__title">A graduation project built like a product.</h2>
 
       <p class="cs-story">
-        QanoonBridge started as a final year requirement and became the project that taught me how to think in systems — tenants, roles, permissions, and geography as first-class design decisions rather than afterthoughts bolted onto a CRUD app.
+        QanoonBridge started as a final year requirement and became the project that taught me how to think in systems: tenants, roles, permissions, and geography as first-class design decisions rather than afterthoughts bolted onto a CRUD app.
       </p>
 
       <p class="cs-text">
-        I designed the schema before the UI, the permission model before the dashboards, and the matching engine's fallback chain before its formula. That ordering — architecture first, screens second — is the single biggest difference between a project that demos well and one that could actually be handed to an organization and run.
+        I designed the schema before the UI, the permission model before the dashboards, and the matching engine's fallback chain before its formula. That ordering (architecture first, screens second) is the single biggest difference between a project that demos well and one that could actually be handed to an organization and run.
       </p>
 
       <div class="cs-stat-row">
@@ -1665,20 +1665,20 @@ Citizen submits case (city, district, province, category)
     <section class="cs-section">
       <div class="cs-section__label">More Work</div>
       <h2 class="cs-section__title">Other systems I've built.</h2>
-      <p class="cs-text">Each project pushed me into different engineering territory. Here's what else I've shipped — all production, all end-to-end.</p>
+      <p class="cs-text">Each project pushed me into different engineering territory. Here's what else I've shipped: all production, all end-to-end.</p>
 
       <div class="cs-explore-grid">
         <a href="salesplateformcasestudy.html" class="cs-explore-card">
           <span class="cs-explore-card__tag">Enterprise SaaS · ISP Sales CRM · USA Client</span>
           <div class="cs-explore-card__title">How I Built an Entire ISP Sales Platform for Their Daily Operations</div>
-          <div class="cs-explore-card__body">Custom commission tracking CRM — 800+ active users, iOS App Store, AI-powered OCR, and full payroll automation. Built as founding engineer in 6 months.</div>
+          <div class="cs-explore-card__body">Custom commission tracking CRM: 800+ active users, iOS App Store, AI-powered OCR, and full payroll automation. Built as founding engineer in 6 months.</div>
           <span class="cs-explore-card__cta">Read the case study →</span>
         </a>
 
         <a href="pfcloud-casestudy.html" class="cs-explore-card">
           <span class="cs-explore-card__tag">Production Hosting · Multi-Tenant · Multi-Frontend</span>
           <div class="cs-explore-card__title">PFCloud: A Multi-Frontend Hosting Platform Serving Real Customers</div>
-          <div class="cs-explore-card__body">Java Vert.x backend, 100+ APIs, Vue.js dashboards, Stripe billing, Proxmox VPS provisioning — built and deployed for a live hosting business.</div>
+          <div class="cs-explore-card__body">Java Vert.x backend, 100+ APIs, Vue.js dashboards, Stripe billing, Proxmox VPS provisioning, built and deployed for a live hosting business.</div>
           <span class="cs-explore-card__cta">Read the case study →</span>
         </a>
       </div>
