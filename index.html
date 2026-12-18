@@ -4369,7 +4369,7 @@
   <meta property="og:image" content="https://jawadahmad.me/img/og/og-home.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:url" content="https://jawadahmad.me/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jawad Ahmad - CRM & SaaS Developer">
@@ -4386,12 +4386,6 @@
 
   <!-- Google Verification -->
   <meta name="google-site-verification" content="qKESQtyOFuGC6aDczLrSDiSVjJYUPIn3g_5YadxPHjQ">
-
-  <!-- Additional SEO Meta Tags -->
-  <meta property="article:author" content="Jawad Ahmad">
-  <meta property="article:published_time" content="2024-01-01">
-  <meta property="article:modified_time" content="2024-11-14">
-
 
   <!-- Enhanced JSON-LD Schema Markup -->
   <script type="application/ld+json">
@@ -4417,7 +4411,7 @@
       },
       {
         "@type": "ProfessionalService",
-        "@id": "https://jawadahmad.me/#business",
+        "@id": "https://jawadahmad.me/#service",
         "name": "Jawad Ahmad - CRM & Commission Software Development",
         "description": "Professional software development services specializing in custom CRM systems, commission tracking platforms, and multi-tenant SaaS applications for field sales teams.",
         "telephone": "+923011414134",
@@ -4448,7 +4442,9 @@
   </script>
 
   <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="offer-popup.css">
   <script src="nav.js" defer></script>
+  <script src="offer-popup.js" defer></script>
 
   <style id="ui-nov20">
     /* ---------- hero ---------- */
@@ -4566,10 +4562,9 @@
         <li><a href="index.html" data-spy="Home" aria-current="page">Home</a></li>
         <li><a href="#About" data-spy="About">About</a></li>
         <li><a href="#Services" data-spy="Services">Services</a></li>
-        <li><a href="#Projects" data-spy="Projects">Case Studies</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
+        <li><a href="#Projects" data-spy="Projects">My Work</a></li>
         <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="philosophy.html">Philosophy</a></li>
-        <li><a href="#Skills" data-spy="Skills">Expertise</a></li>
       </ul>
     </nav>
     <div class="sn__actions">
@@ -4593,10 +4588,9 @@
         <li><a href="index.html" data-spy="Home" aria-current="page">Home</a></li>
         <li><a href="#About" data-spy="About">About</a></li>
         <li><a href="#Services" data-spy="Services">Services</a></li>
-        <li><a href="#Projects" data-spy="Projects">Case Studies</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
+        <li><a href="#Projects" data-spy="Projects">My Work</a></li>
         <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="philosophy.html">Philosophy</a></li>
-        <li><a href="#Skills" data-spy="Skills">Expertise</a></li>
       </ul>
     </nav>
     <div class="sn__drawer-actions">
@@ -4632,13 +4626,13 @@
             Let's Talk
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a href="#Projects" class="btn2 btn2--ghost btn2--lg">See case studies</a>
+          <a href="#Projects" class="btn2 btn2--ghost btn2--lg">See my work</a>
         </div>
         <ul class="hero2__proof" aria-label="Proof of work">
           <li><strong>800+</strong><span>active users</span></li>
           <li><strong>200+</strong><span>web PRs merged</span></li>
           <li><strong>60+</strong><span>iOS PRs merged</span></li>
-          <li><strong>4 years</strong><span>experience</span></li>
+          <li><strong>Since Dec 2025</strong><span>still owning it</span></li>
         </ul>
       </div>
 
@@ -4784,158 +4778,146 @@
 
   <!-- ===== HOW I WORK SECTION ===== -->
   <section class="hiw2" id="how-i-work">
-    <!-- Floating SVG particles -->
     <div class="hiw2__particles" aria-hidden="true">
       <svg class="hiw2__particle hiw2__particle--a" viewBox="0 0 50 50" fill="none"><circle cx="25" cy="25" r="22" stroke="rgba(96,165,250,.18)" stroke-width="1" stroke-dasharray="5 3"/></svg>
-      <svg class="hiw2__particle hiw2__particle--b" viewBox="0 0 40 40" fill="none"><rect x="4" y="4" width="32" height="32" rx="8" stroke="rgba(167,139,250,.2)" stroke-width="1.2"/></svg>
       <svg class="hiw2__particle hiw2__particle--c" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="15" stroke="rgba(52,211,153,.18)" stroke-width="1"/></svg>
-      <svg class="hiw2__particle hiw2__particle--d" viewBox="0 0 44 44" fill="none"><polygon points="22,3 41,38 3,38" stroke="rgba(96,165,250,.15)" stroke-width="1.2" fill="none"/></svg>
-      <svg class="hiw2__particle hiw2__particle--e" viewBox="0 0 32 32" fill="none"><rect x="3" y="3" width="26" height="26" rx="4" stroke="rgba(167,139,250,.15)" stroke-width="1" stroke-dasharray="3 2"/></svg>
     </div>
 
     <div class="hiw2__inner">
-
-      <!-- Header -->
       <header class="hiw2__header">
-        <span class="hiw2__eyebrow">Engagement model</span>
+        <span class="hiw2__eyebrow">How I Work</span>
         <h2 class="hiw2__heading">How I work with you</h2>
-        <p class="hiw2__subtext">One continuous loop from idea to production not a handoff between strangers at every phase.</p>
+        <p class="hiw2__subtext">Four clear stages, from a free fit call to long-term ownership of your product.</p>
       </header>
 
-      <!-- Timeline layout -->
-      <div class="hiw2__timeline">
-
-        <!-- Step 01 -->
-        <div class="hiw2__step">
-          <div class="hiw2__step-left">
-            <div class="hiw2__step-num-wrap">
-              <div class="hiw2__step-num">01</div>
-              <div class="hiw2__step-line" aria-hidden="true"></div>
-            </div>
-          </div>
-          <div class="hiw2__step-card">
-            <div class="hiw2__step-shine" aria-hidden="true"></div>
-            <div class="hiw2__step-header">
-              <div class="hiw2__step-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              </div>
-              <div>
-                <div class="hiw2__step-phase">Phase 1</div>
-                <h3 class="hiw2__step-title">Ship the MVP</h3>
-              </div>
-              <span class="hiw2__step-tag">Week 1–4</span>
-            </div>
-            <p class="hiw2__step-desc">I build the first working version fast no speculation, no over-engineering. Every architecture decision gets discussed directly with you so nothing is built on assumptions.</p>
-            <ul class="hiw2__step-bullets">
-              <li>Working software in your hands within weeks</li>
-              <li>Direct async communication, no PM layer</li>
-              <li>Decisions documented and agreed before building</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Step 02 -->
-        <div class="hiw2__step">
-          <div class="hiw2__step-left">
-            <div class="hiw2__step-num-wrap">
-              <div class="hiw2__step-num">02</div>
-              <div class="hiw2__step-line" aria-hidden="true"></div>
-            </div>
-          </div>
-          <div class="hiw2__step-card">
-            <div class="hiw2__step-shine" aria-hidden="true"></div>
-            <div class="hiw2__step-header">
-              <div class="hiw2__step-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 15 15"/></svg>
-              </div>
-              <div>
-                <div class="hiw2__step-phase">Phase 2</div>
-                <h3 class="hiw2__step-title">Test it with real usage</h3>
-              </div>
-              <span class="hiw2__step-tag">Month 1–2</span>
-            </div>
-            <p class="hiw2__step-desc">Real users, real data. I watch how the system behaves under actual payroll and sales load, then adjust what gets built next based on what breaks or slows down.</p>
-            <ul class="hiw2__step-bullets">
-              <li>Monitor queries and job performance under real data volume</li>
-              <li>Fix what breaks before adding new features</li>
-              <li>Adjust the build plan based on what the data shows</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Step 03 -->
-        <div class="hiw2__step">
-          <div class="hiw2__step-left">
-            <div class="hiw2__step-num-wrap">
-              <div class="hiw2__step-num">03</div>
-              <div class="hiw2__step-line" aria-hidden="true"></div>
-            </div>
-          </div>
-          <div class="hiw2__step-card">
-            <div class="hiw2__step-shine" aria-hidden="true"></div>
-            <div class="hiw2__step-header">
-              <div class="hiw2__step-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-              </div>
-              <div>
-                <div class="hiw2__step-phase">Phase 3</div>
-                <h3 class="hiw2__step-title">Harden it into the product</h3>
-              </div>
-              <span class="hiw2__step-tag">Month 2–4</span>
-            </div>
-            <p class="hiw2__step-desc">What survived validation gets upgraded. Auth hardens, edge-cases get covered, the data model gets reviewed for scale, and the system stops being an MVP and starts being a product.</p>
-            <ul class="hiw2__step-bullets">
-              <li>Security review and RLS / permission audit</li>
-              <li>Database schema optimisation for growth</li>
-              <li>Error handling, logging, and monitoring added</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Step 04 -->
-        <div class="hiw2__step hiw2__step--last">
-          <div class="hiw2__step-left">
-            <div class="hiw2__step-num-wrap">
-              <div class="hiw2__step-num hiw2__step-num--accent">04</div>
-            </div>
-          </div>
-          <div class="hiw2__step-card hiw2__step-card--accent">
-            <div class="hiw2__step-shine" aria-hidden="true"></div>
-            <div class="hiw2__step-header">
-              <div class="hiw2__step-icon hiw2__step-icon--accent" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-              </div>
-              <div>
-                <div class="hiw2__step-phase hiw2__step-phase--accent">Phase 4</div>
-                <h3 class="hiw2__step-title">Scale it</h3>
-              </div>
-              <span class="hiw2__step-tag hiw2__step-tag--accent">Ongoing</span>
-            </div>
-            <p class="hiw2__step-desc">I build it to handle growth. As the user base and data volume climb, I tune queries, add background jobs for heavy operations like CSV imports and payroll batches, and make sure the system stays fast without rewrites.</p>
-            <ul class="hiw2__step-bullets">
-              <li>Performance monitoring and query tuning</li>
-              <li>Background job queues for heavy operations</li>
-              <li>Architecture that scales without rewrites</li>
-            </ul>
-          </div>
-        </div>
-
+      <div class="hiw2-strip" role="list">
+        <article class="hiw2-strip__card" role="listitem">
+          <span class="hiw2-strip__num">01</span>
+          <h3 class="hiw2-strip__title">Founder Fit Call</h3>
+          <p class="hiw2-strip__desc">Free, 30–45 min. I learn your business and the bottleneck, and we see if there is mutual fit.</p>
+        </article>
+        <article class="hiw2-strip__card hiw2-strip__card--featured" role="listitem">
+          <span class="hiw2-strip__num">02</span>
+          <h3 class="hiw2-strip__title">Production Validation Sprint</h3>
+          <p class="hiw2-strip__desc">3 weeks. I solve one meaningful production problem and you see working software every week. Starting at $750.</p>
+        </article>
+        <article class="hiw2-strip__card" role="listitem">
+          <span class="hiw2-strip__num">03</span>
+          <h3 class="hiw2-strip__title">Mutual Decision</h3>
+          <p class="hiw2-strip__desc">Both of us decide if we're a good fit to continue.</p>
+        </article>
+        <article class="hiw2-strip__card" role="listitem">
+          <span class="hiw2-strip__num">04</span>
+          <h3 class="hiw2-strip__title">Product Ownership</h3>
+          <p class="hiw2-strip__desc">Monthly ownership. I stay responsible for the product as it grows.</p>
+        </article>
       </div>
 
-      <!-- Bottom callout -->
       <div class="hiw2__callout">
         <div class="hiw2__callout-icon" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
         </div>
-        <p class="hiw2__callout-text">One engineer. Full ownership. MVP&nbsp;→&nbsp;production&nbsp;→&nbsp;users&nbsp;→&nbsp;scale without handing the product off at every phase.</p>
-        <a href="#Contact" class="hiw2__callout-cta">
-          Start a conversation
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <p class="hiw2__callout-text">One engineer. Full ownership — from a free fit call through a 3-week sprint into long-term product ownership.</p>
+        <a href="how-i-work.html" class="hiw2__callout-cta">
+          See full process and pricing
         </a>
       </div>
-
     </div>
   </section>
+
+  <style>
+    .hiw2-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin: 2rem 0 2.25rem;
+    }
+    .hiw2-strip__card {
+      padding: 1.15rem 1.1rem;
+      border-radius: 16px;
+      border: 1px solid var(--pp2-line, rgba(148,163,184,.16));
+      background: var(--pp2-glass, rgba(8,14,32,.72));
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+    .hiw2-strip__card--featured {
+      box-shadow: 0 0 0 1px rgba(59,130,246,.35), 0 0 28px -12px rgba(59,130,246,.5);
+    }
+    .hiw2-strip__num {
+      display: block;
+      margin-bottom: .4rem;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      color: var(--pp2-blue, #60a5fa);
+    }
+    .hiw2-strip__title {
+      margin: 0 0 .45rem;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ui-ink, #f1f5ff);
+    }
+    .hiw2-strip__desc {
+      margin: 0;
+      font-size: .9rem;
+      line-height: 1.5;
+      color: var(--ui-muted, #a9b8d6);
+    }
+    @media (max-width: 960px) {
+      .hiw2-strip { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .hiw2-strip { grid-template-columns: 1fr; }
+    }
+    .wibf-fit {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 2rem 0 1.5rem;
+      padding: 1.25rem;
+      border-radius: 18px;
+      border: 1px solid var(--pp2-line, rgba(148,163,184,.16));
+      background: var(--pp2-glass, rgba(8,14,32,.55));
+    }
+    .wibf-fit h3 {
+      margin: 0 0 .75rem;
+      font-size: .95rem;
+      font-weight: 700;
+    }
+    .wibf-fit ul { margin: 0; padding: 0; list-style: none; }
+    .wibf-fit li {
+      display: flex;
+      gap: .5rem;
+      align-items: flex-start;
+      margin: 0 0 .55rem;
+      font-size: .9rem;
+      color: var(--ui-muted, #a9b8d6);
+      line-height: 1.4;
+    }
+    .wibf-fit li span { flex-shrink: 0; }
+    .wibf-fit__mark {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-top: .4rem;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .wibf-fit__mark--yes { background: #34d399; }
+    .wibf-fit__mark--no { background: #f87171; }
+    .wibf-fit__link {
+      grid-column: 1 / -1;
+      text-align: center;
+      margin-top: .25rem;
+      font-weight: 700;
+      color: var(--pp2-blue, #60a5fa);
+      text-decoration: none;
+    }
+    .wibf-fit__link:hover { text-decoration: underline; }
+    @media (max-width: 720px) {
+      .wibf-fit { grid-template-columns: 1fr; }
+    }
+  </style>
 
   <style>
     /* =====================================================
@@ -5780,21 +5762,21 @@
           </div>
         </div>
 
-        <!-- Service 3 - Prototype Sprint -->
+        <!-- Service 3 - Production Validation Sprint -->
         <div class="service-card">
           <div class="service-icon">
             <div class="icon-wrapper">
               <i class="fas fa-rocket" aria-hidden="true"></i>
             </div>
           </div>
-          <h3 class="service-title">Prototype Sprint</h3>
+          <h3 class="service-title">Production Validation Sprint</h3>
           <p class="service-description">
-            From $400, about 4 weeks, your prototype live in production. Once the idea is validated, we agree the long-term rate.
+            Fix one broken workflow in 3 weeks — Starting at $750. I solve one meaningful production problem in your business and ship it to production.
           </p>
           <div class="service-features">
-            <span class="feature">Fixed Starting Rate</span>
-            <span class="feature">4-Week Target Timeline</span>
-            <span class="feature">Live in Production</span>
+            <span class="feature">One Production Problem</span>
+            <span class="feature">3-Week Sprint</span>
+            <span class="feature">Working Software Every Week</span>
           </div>
           <div class="tech-stack">
             <i class="devicon-nextjs-plain colored" title="Next.js" aria-hidden="true"></i>
@@ -5803,8 +5785,8 @@
             <i class="devicon-supabase-plain colored" title="Supabase" aria-hidden="true"></i>
           </div>
           <div class="service-cta">
-            <a href="#Contact" class="service-link">
-              Start Prototype
+            <a href="how-i-work.html" class="service-link">
+              See How I Work
               <i class="fas fa-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
@@ -5955,7 +5937,7 @@
             </div>
             <div class="cs2__tl-thumb">
               <div class="cs2__tl-img-wrap">
-                <img src="https://i.postimg.cc/XvjLsP7Z/Chat-GPT-Image-Feb-1-2026-05-49-36-PM.png"
+                <img src="img/case-studies/field-sales-crm-dashboard.png"
                   alt="Sales platform dashboard" width="600" height="400" loading="lazy" decoding="async" class="cs2__tl-img" />
                 <div class="cs2__tl-img-overlay" aria-hidden="true">
                   <span>Enterprise Sales and Finance SaaS</span>
@@ -6014,7 +5996,7 @@
             </div>
             <div class="cs2__tl-thumb">
               <div class="cs2__tl-img-wrap">
-                <img src="https://i.postimg.cc/SKw6q5VY/Gemini-Generated-Image-ot7yubot7yubot7y.png"
+                <img src="img/case-studies/commission-payroll-ledger.png"
                   alt="Commission and payroll automation ledger" width="600" height="400" loading="lazy" decoding="async" class="cs2__tl-img" />
                 <div class="cs2__tl-img-overlay cs2__tl-img-overlay--green" aria-hidden="true">
                   <span>Payroll and Commission Ledger</span>
@@ -6115,7 +6097,7 @@
             <div class="cs2__mini-tags">
               <span>Java</span><span>React</span><span>MySQL</span><span>Nginx</span>
             </div>
-            <a href="casestudy.html" class="cs2__mini-link">View case study →</a>
+            <a href="casestudy.html" class="cs2__mini-link">View case study</a>
           </div>
         </div>
 
@@ -6144,7 +6126,7 @@
             <div class="cs2__mini-tags">
               <span>Java</span><span>Vue.js</span><span>Redis</span><span>Docker</span>
             </div>
-            <a href="pfcloud-casestudy.html" class="cs2__mini-link">View case study →</a>
+            <a href="pfcloud-casestudy.html" class="cs2__mini-link">View case study</a>
           </div>
         </div>
 
@@ -6175,7 +6157,7 @@
             <div class="cs2__mini-tags">
               <span>React</span><span>Node.js</span><span>PostgreSQL</span>
             </div>
-            <a href="qanoonbridgecasestudy.html" class="cs2__mini-link">View case study →</a>
+            <a href="qanoonbridgecasestudy.html" class="cs2__mini-link">View case study</a>
           </div>
         </div>
 
@@ -6677,15 +6659,15 @@
           <div class="resume-details">
             <h3 class="resume-degree">Product-Focused Full-Stack Engineer</h3>
             <p class="resume-institution">Independent Business Consultant</p>
-            <p class="resume-duration">4 years</p>
+            <p class="resume-duration">Dec 2025 – Present</p>
             <p class="resume-cgpa">
-              Recent Work: Private Sales Platform + Commission & Payroll Automation, CloudMaster Pro (4 weeks), PFCloud Platform (1+
-              month)
+              Recent Work: Field sales CRM + commission &amp; payroll automation (built solo in ~6 months, still
+              maintaining), CloudMaster Pro (4 weeks), PFCloud Platform (1+ month)
             </p>
             <p class="resume-info">
-              Specializing in end-to-end ownership of production systems that real businesses depend on. Recent focus on
-              Excel replacement systems, multi-tenant SaaS platforms, and business management solutions. Currently
-              maintaining a field sales CRM with 800+ active users, on web and iOS, for a US company.
+              End-to-end ownership of production systems that real businesses depend on. Focused on spreadsheet
+              replacement, multi-tenant SaaS, and field-sales operations. Currently maintaining a field sales CRM with
+              800+ active users, on web and iOS, for a US company — started from a blank repo in December 2025.
             </p>
           </div>
         </div>
@@ -6956,9 +6938,29 @@
 
       </div>
 
+      <div class="wibf-fit" aria-label="Is this a good fit?">
+        <div>
+          <h3>Is this a good fit?</h3>
+          <ul>
+            <li><span class="wibf-fit__mark wibf-fit__mark--yes" aria-hidden="true"></span> You already have customers and revenue</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--yes" aria-hidden="true"></span> Operations run on spreadsheets and manual work</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--yes" aria-hidden="true"></span> You want long-term technical ownership</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Not a fit</h3>
+          <ul>
+            <li><span class="wibf-fit__mark wibf-fit__mark--no" aria-hidden="true"></span> You want the cheapest developer</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--no" aria-hidden="true"></span> You need a one-day fix</li>
+            <li><span class="wibf-fit__mark wibf-fit__mark--no" aria-hidden="true"></span> You're collecting quotes from many freelancers</li>
+          </ul>
+        </div>
+        <a class="wibf-fit__link" href="how-i-work.html">See how I work</a>
+      </div>
+
       <!-- CTA row -->
       <div class="wibf2__cta">
-        <p class="wibf2__cta-text">If any of these describe your situation, the fastest path forward is a 20-minute call.</p>
+        <p class="wibf2__cta-text">If any of these describe your situation, the fastest path forward is a free Founder Fit Call.</p>
         <a href="#Contact" class="wibf2__cta-btn">
           Discuss your project
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -7594,6 +7596,7 @@
       <div class="footer-column">
         <h4>Work With Me</h4>
         <ul class="footer-links">
+          <li><a href="how-i-work.html">How I Work</a></li>
           <li><a href="index.html#Contact">Book a Strategy Call</a></li>
           <li><a href="Jawad Ahmad CV.pdf" download>Download Business Profile</a></li>
           <li><a href="salesplateformcasestudy.html">View Case Studies</a></li>

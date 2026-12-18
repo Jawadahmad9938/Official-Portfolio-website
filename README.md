@@ -73,7 +73,7 @@ cd Official-Portfolio-website
 
 📱 WhatsApp: +92 301 1414134
 
-🔗 LinkedIn
+🔗 LinkedIn: https://www.linkedin.com/in/jawad-ahmad-9938938484djf/
  | Facebook
  | Twitter/X
 
