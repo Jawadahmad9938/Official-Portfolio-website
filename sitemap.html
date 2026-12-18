@@ -781,6 +781,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#About">About</a></li>
         <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
         <li><a href="index.html#Projects">Case Studies</a></li>
         <li><a href="blogs.html">Blogs</a></li>
         <li><a href="philosophy.html">Philosophy</a></li>
@@ -808,6 +809,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#About">About</a></li>
         <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
         <li><a href="index.html#Projects">Case Studies</a></li>
         <li><a href="blogs.html">Blogs</a></li>
         <li><a href="philosophy.html">Philosophy</a></li>
@@ -832,6 +834,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="index.html#About">About</a></li>
       <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
       <li><a href="index.html#Projects">Projects</a></li>
       <li><a href="blogs.html">Blog</a></li>
       <li><a href="philosophy.html">Philosophy</a></li>
@@ -908,6 +911,18 @@
                   <h3 class="link-title">Services</h3>
                   <p class="link-description">
                     Web development services I offer to clients worldwide
+                  </p>
+                </div>
+                <i class="fas fa-arrow-right link-arrow"></i>
+              </li>
+              <li class="sitemap-link">
+                <div class="link-icon">
+                  <i class="fas fa-route"></i>
+                </div>
+                <div class="link-content">
+                  <h3 class="link-title">How I Work</h3>
+                  <p class="link-description">
+                    Founder Fit Call, 3-week Production Validation Sprint, mutual decision, and monthly product ownership
                   </p>
                 </div>
                 <i class="fas fa-arrow-right link-arrow"></i>
@@ -1352,6 +1367,7 @@
       <div class="footer-column">
         <h4>Work With Me</h4>
         <ul class="footer-links">
+          <li><a href="how-i-work.html">How I Work</a></li>
           <li><a href="index.html#Contact">Book a Strategy Call</a></li>
           <li><a href="Jawad Ahmad CV.pdf" download>Download Business Profile</a></li>
           <li><a href="salesplateformcasestudy.html">View Case Studies</a></li>
@@ -1512,23 +1528,21 @@
           .querySelectorAll(".sitemap-link")[3]
           .addEventListener(
             "click",
+            () => (window.location.href = "how-i-work.html")
+          );
+        document
+          .querySelectorAll(".sitemap-link")[4]
+          .addEventListener(
+            "click",
             () => (window.location.href = "index.html#Projects")
           );
 
         // Blog Pages
         document
-          .querySelectorAll(".sitemap-link")[4]
-          .addEventListener(
-            "click",
-            () => (window.location.href = "blogs.html")
-          );
-        document
           .querySelectorAll(".sitemap-link")[5]
           .addEventListener(
             "click",
-            () =>
-              (window.location.href =
-                "blog-post.html?slug=mastering-the-mern-stack-a-comprehensive-guide-for-beginners-in-2025")
+            () => (window.location.href = "blogs.html")
           );
         document
           .querySelectorAll(".sitemap-link")[6]
@@ -1536,10 +1550,18 @@
             "click",
             () =>
               (window.location.href =
-                "blog-post.html?slug=10-advanced-react-hooks-you-should-master-in-2025")
+                "blog-post.html?slug=mastering-the-mern-stack-a-comprehensive-guide-for-beginners-in-2025")
           );
         document
           .querySelectorAll(".sitemap-link")[7]
+          .addEventListener(
+            "click",
+            () =>
+              (window.location.href =
+                "blog-post.html?slug=10-advanced-react-hooks-you-should-master-in-2025")
+          );
+        document
+          .querySelectorAll(".sitemap-link")[8]
           .addEventListener(
             "click",
             () =>
@@ -1549,26 +1571,26 @@
 
         // Professional Pages
         document
-          .querySelectorAll(".sitemap-link")[8]
+          .querySelectorAll(".sitemap-link")[9]
           .addEventListener(
             "click",
             () => (window.location.href = "index.html#Skills")
           );
         document
-          .querySelectorAll(".sitemap-link")[9]
+          .querySelectorAll(".sitemap-link")[10]
           .addEventListener(
             "click",
             () => (window.location.href = "index.html#Projects")
           );
         document
-          .querySelectorAll(".sitemap-link")[10]
+          .querySelectorAll(".sitemap-link")[11]
           .addEventListener(
             "click",
             () =>
               (window.location.href = "Jawad-Ahmad-Full-Stack-Developer-CV.pdf")
           );
         document
-          .querySelectorAll(".sitemap-link")[11]
+          .querySelectorAll(".sitemap-link")[12]
           .addEventListener(
             "click",
             () => (window.location.href = "index.html#Contact")
@@ -1576,13 +1598,13 @@
 
         // Legal Pages
         document
-          .querySelectorAll(".sitemap-link")[12]
+          .querySelectorAll(".sitemap-link")[13]
           .addEventListener(
             "click",
             () => (window.location.href = "privacy.html")
           );
         document
-          .querySelectorAll(".sitemap-link")[13]
+          .querySelectorAll(".sitemap-link")[14]
           .addEventListener(
             "click",
             () => (window.location.href = "disclaimer.html")
