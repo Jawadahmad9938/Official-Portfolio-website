@@ -24,16 +24,16 @@
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
 
-  <title>Offline iOS App for 800+ Active Users | Jawad Ahmad</title>
-  <meta name="description" content="How I built an offline-ready iOS app for 800+ active users. Sales saved with no signal, synced on reconnect, deduped, and kept in parity with the web.">
+  <title>Offline iOS Field Sales App Case Study | Jawad Ahmad</title>
+  <meta name="description" content="I built an offline-ready iOS field sales app for 800+ active users—sales saved with no signal, synced on reconnect, deduped, and kept in parity with the web.">
   <meta name="keywords" content="offline iOS app field sales, offline first React Native app, Expo offline sync, field sales rep app, door to door sales app developer, React Native Supabase developer, iOS app for sales teams">
   <meta name="author" content="Jawad Ahmad">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
   <link rel="canonical" href="https://jawadahmad.me/ios-offline-sync-casestudy.html">
 
-  <meta property="og:title" content="An Offline iOS App Built for Reps With No Signal">
-  <meta property="og:description" content="Built for the street, not the office wifi. How I built the iOS app for 800+ active users, with offline sync, dedupe and 60+ merged PRs.">
+  <meta property="og:title" content="Offline iOS Field Sales App Case Study | Jawad Ahmad">
+  <meta property="og:description" content="Offline-ready iOS field sales app for 800+ active users—sync, dedupe, and 60+ merged PRs.">
   <meta property="og:image" content="https://jawadahmad.me/img/og/og-ios.jpg">
   <meta property="og:url" content="https://jawadahmad.me/ios-offline-sync-casestudy.html">
   <meta property="og:type" content="article">
@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Jawad_9938">
   <meta name="twitter:creator" content="@Jawad_9938">
-  <meta name="twitter:title" content="An Offline iOS App Built for Reps With No Signal">
-  <meta name="twitter:description" content="Built for the street, not the office wifi. How I built the iOS app for 800+ active users, with offline sync, dedupe and 60+ merged PRs.">
+  <meta name="twitter:title" content="Offline iOS Field Sales App Case Study | Jawad Ahmad">
+  <meta name="twitter:description" content="Offline-ready iOS field sales app for 800+ active users—sync, dedupe, and 60+ merged PRs.">
   <meta name="twitter:image" content="https://jawadahmad.me/img/og/og-ios.jpg">
 
   <script type="application/ld+json">
@@ -50,28 +50,35 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Article",
+        "@type": "TechArticle",
         "@id": "https://jawadahmad.me/ios-offline-sync-casestudy.html#article",
         "headline": "An Offline iOS App for Field Sales Reps With No Signal",
-        "description": "How I built an offline-ready iOS app for 800+ active users. Sales saved with no signal, synced on reconnect, deduped, and kept in parity with the web.",
-        "image": "https://i.postimg.cc/50qzPtDT/jawad-hero-img.webp",
+        "description": "I built an offline-ready iOS field sales app for 800+ active users—sales saved with no signal, synced on reconnect, deduped, and kept in parity with the web.",
+        "image": "https://jawadahmad.me/img/og/og-ios.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-18",
         "inLanguage": "en",
         "articleSection": "Case Study",
         "keywords": ["offline iOS app", "offline sync", "React Native", "Expo", "field sales app", "dedupe", "Supabase"],
         "about": ["Mobile app development", "Offline sync", "Field sales software"],
-        "author": { "@type": "Person", "name": "Jawad Ahmad", "url": "https://jawadahmad.me/", "sameAs": ["https://github.com/Jawadahmad9938"] },
-        "publisher": { "@type": "Person", "name": "Jawad Ahmad", "url": "https://jawadahmad.me/" },
+        "author": { "@id": "https://jawadahmad.me/#person" },
+        "publisher": { "@id": "https://jawadahmad.me/#person" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://jawadahmad.me/ios-offline-sync-casestudy.html" }
       },
       {
         "@type": "BreadcrumbList",
+        "@id": "https://jawadahmad.me/ios-offline-sync-casestudy.html#breadcrumb",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jawadahmad.me/" },
           { "@type": "ListItem", "position": 2, "name": "Case Studies", "item": "https://jawadahmad.me/index.html#Projects" },
           { "@type": "ListItem", "position": 3, "name": "Offline iOS Field App", "item": "https://jawadahmad.me/ios-offline-sync-casestudy.html" }
         ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jawadahmad.me/#person",
+        "name": "Jawad Ahmad",
+        "url": "https://jawadahmad.me/"
       }
     ]
   }
@@ -442,6 +449,84 @@
         font-size: 1.75rem;
       }
     }
+
+    .cs-exec-summary {
+      max-width: 920px;
+      margin: 1.75rem auto 0;
+      padding: 1.25rem 1.5rem;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+      text-align: left;
+    }
+    .cs-exec-summary__label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 0.45rem;
+      font-weight: 600;
+    }
+    .cs-exec-summary__text {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: #e2e8f0;
+    }
+    .cs-series-strip {
+      max-width: 920px;
+      margin: 1.25rem auto 0;
+      padding: 1rem 1.25rem;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 12px;
+      text-align: left;
+    }
+    .cs-series-strip__label {
+      margin: 0 0 0.55rem;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .cs-series-strip__list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.88rem;
+    }
+    .cs-series-strip__list a {
+      color: #a5b4fc;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(165, 180, 252, 0.35);
+    }
+    .cs-series-strip__list a:hover { color: #c7d2fe; }
+    .cs-series-strip__list [aria-current="page"] {
+      color: #f8fafc;
+      border-bottom-color: transparent;
+      font-weight: 600;
+      pointer-events: none;
+    }
+    .cs-sprint-cta {
+      max-width: 720px;
+      margin: 2rem auto;
+      text-align: center;
+      font-size: 1.05rem;
+      line-height: 1.55;
+      color: #cbd5e1;
+    }
+    .cs-sprint-cta a {
+      color: #34d399;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(52, 211, 153, 0.4);
+    }
+    .cs-sprint-cta a:hover { border-bottom-color: #34d399; }
   </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFQG6K8M2R"></script>
   <link rel="stylesheet" href="footer.css" />
@@ -468,6 +553,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#About">About</a></li>
         <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
         <li><a href="index.html#Projects" aria-current="page">Case Studies</a></li>
         <li><a href="blogs.html">Blogs</a></li>
         <li><a href="philosophy.html">Philosophy</a></li>
@@ -495,6 +581,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#About">About</a></li>
         <li><a href="index.html#Services">Services</a></li>
+        <li><a href="how-i-work.html">How I Work</a></li>
         <li><a href="index.html#Projects" aria-current="page">Case Studies</a></li>
         <li><a href="blogs.html">Blogs</a></li>
         <li><a href="philosophy.html">Philosophy</a></li>
@@ -578,6 +665,20 @@
     </div>
   </section>
 
+  <div class="cs-exec-summary" role="note" aria-label="Executive summary">
+    <span class="cs-exec-summary__label">Executive Summary</span>
+    <p class="cs-exec-summary__text">Field reps needed to report sales from driveways with no signal—and still match web payroll. I built an offline-first iOS app with local save, reconnect sync, and dedupe against the same rules as the CRM. Outcome: 800+ active users report from the street without losing sales.</p>
+  </div>
+
+  <nav class="cs-series-strip" aria-label="Field sales system chapters">
+    <p class="cs-series-strip__label">One production system, 4 chapters: 1 Platform · 2 Commission &amp; Payroll · 3 Safe AI Access · 4 Offline iOS App</p>
+    <ol class="cs-series-strip__list">
+      <li><a href="salesplateformcasestudy.html">1 Platform</a></li>
+      <li><a href="sales-finance-casestudy.html">2 Commission &amp; Payroll</a></li>
+      <li><a href="ai-api-integration-casestudy.html">3 Safe AI Access</a></li>
+      <li><a href="ios-offline-sync-casestudy.html" aria-current="page">4 Offline iOS App</a></li>
+    </ol>
+  </nav>
 
   <div class="case-content">
 
@@ -867,6 +968,11 @@ Rep reports a sale on the doorstep  (typed, or filled from a photo)
       </p>
     </section>
 
+    <p class="cs-sprint-cta">
+      Have one workflow bottleneck to fix first?<br>
+      <a href="how-i-work.html">See how my 3-week Production Validation Sprint works →</a>
+    </p>
+
     <div class="case-cta-section">
       <h3>Need a Field App That Works Without Signal?</h3>
       <p>If your reps still write sales on paper, or your app loses them when the signal drops, tell me how your team sells and what your office checks before it pays. I will tell you honestly what I would build first.</p>
@@ -991,6 +1097,7 @@ Rep reports a sale on the doorstep  (typed, or filled from a photo)
       <div class="footer-column">
         <h4>Work With Me</h4>
         <ul class="footer-links">
+          <li><a href="how-i-work.html">How I Work</a></li>
           <li><a href="index.html#Contact">Book a Strategy Call</a></li>
           <li><a href="Jawad Ahmad CV.pdf" download>Download Business Profile</a></li>
           <li><a href="salesplateformcasestudy.html">View Case Studies</a></li>
