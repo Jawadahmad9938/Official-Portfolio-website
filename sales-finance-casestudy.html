@@ -284,7 +284,7 @@
       box-shadow: 0 4px 16px rgba(37, 99, 235, 0.12);
     }
 
-    .feature-box h5 {
+    .feature-box h3 {
       color: #60a5fa;
       font-size: 1rem;
       margin-bottom: 0.4rem;
@@ -700,7 +700,16 @@
   </section>
 
   <div class="case-visual">
-    <img src="images/ledger-proof-blurred.webp" alt="Company ledger dashboard, client details blurred" width="1920" height="685" loading="lazy" decoding="async" />
+    <picture>
+      <source
+        type="image/webp"
+        srcset="images/ledger-proof-800.webp 800w, images/ledger-proof-1200.webp 1200w, images/ledger-proof-blurred.webp 1920w, images/ledger-proof-2400.webp 2400w"
+        sizes="(max-width: 768px) 100vw, min(1100px, 100vw)"
+      />
+      <img src="images/ledger-proof-blurred.png"
+        alt="Company ledger dashboard showing $5M+ tracked, client details blurred"
+        width="1920" height="685" loading="lazy" decoding="async" />
+    </picture>
     <p class="case-visual-caption">Live company ledger (client details blurred): 589 reps, 34 vendors, 52,755 entries.</p>
   </div>
 
@@ -751,19 +760,19 @@
       </p>
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Operational Layer</h5>
+          <h3>Operational Layer</h3>
           <p><a href="salesplateformcasestudy.html">The field sales platform</a> captures rep activity, mobile submissions, imports, and sales records.</p>
         </div>
         <div class="feature-box">
-          <h5>Financial Layer</h5>
+          <h3>Financial Layer</h3>
           <p>This case study interprets that activity through commission rules, payroll approvals, ledgers, audit trails, and reporting.</p>
         </div>
         <div class="feature-box">
-          <h5>Audience</h5>
+          <h3>Audience</h3>
           <p>Built for finance teams, operations managers, revenue leaders, and commission-heavy businesses that need trust beyond raw sales records.</p>
         </div>
         <div class="feature-box">
-          <h5>Core Promise</h5>
+          <h3>Core Promise</h3>
           <p>Move payroll review away from spreadsheet memory and into a controlled financial system with clear status, ownership, and history.</p>
         </div>
       </div>
@@ -789,35 +798,35 @@
       <h3 class="section-subtitle">Before and After the Finance Engine</h3>
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Before: Revenue Data Was Raw</h5>
+          <h3>Before: Revenue Data Was Raw</h3>
           <p>Sales records existed, but finance still had to interpret them manually before payroll could be trusted.</p>
         </div>
         <div class="feature-box">
-          <h5>After: Revenue Data Became Reviewable</h5>
+          <h3>After: Revenue Data Became Reviewable</h3>
           <p>Records moved through commission logic, payout status, holdback handling, review states, and approval workflows.</p>
         </div>
         <div class="feature-box">
-          <h5>Before: Spreadsheet Payroll</h5>
+          <h3>Before: Spreadsheet Payroll</h3>
           <p>Commission calculations, holdbacks, and payout review were handled through manual files, creating version conflicts and slow month-end checks.</p>
         </div>
         <div class="feature-box">
-          <h5>After: Automated Commission Processing</h5>
+          <h3>After: Automated Commission Processing</h3>
           <p>Sales records move through rule-based commission logic, pay multipliers, holdback handling, and payroll-ready summaries.</p>
         </div>
         <div class="feature-box">
-          <h5>Before: No Audit Confidence</h5>
+          <h3>Before: No Audit Confidence</h3>
           <p>Financial changes could happen without enough context around who changed what, why it changed, and when it happened.</p>
         </div>
         <div class="feature-box">
-          <h5>After: Audit Logs on Financial Changes</h5>
+          <h3>After: Audit Logs on Financial Changes</h3>
           <p>Important financial updates are tracked so admins and accounting users can review the history behind numbers instead of guessing.</p>
         </div>
         <div class="feature-box">
-          <h5>Before: Manager Blind Spots</h5>
+          <h3>Before: Manager Blind Spots</h3>
           <p>Managers lacked a clear view of pending commissions, team performance, rep payouts, and exceptions needing attention.</p>
         </div>
         <div class="feature-box">
-          <h5>After: Review Dashboards</h5>
+          <h3>After: Review Dashboards</h3>
           <p>Manager and accounting dashboards surface the records that need review, approval, correction, or export.</p>
         </div>
       </div>
@@ -962,47 +971,47 @@ Control layers:
 
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Automated Commission Processing</h5>
+          <h3>Automated Commission Processing</h3>
           <p>Commission, holdback, and payout logic moved from spreadsheet formulas into repeatable system rules</p>
         </div>
         <div class="feature-box">
-          <h5>Payroll Approval Pipeline</h5>
+          <h3>Payroll Approval Pipeline</h3>
           <p>Records can move through review, correction, hold, approval, and export states with clearer accountability</p>
         </div>
         <div class="feature-box">
-          <h5>Manager Review Dashboards</h5>
+          <h3>Manager Review Dashboards</h3>
           <p>Managers can inspect team-level commissions, pending payouts, rep performance, and exceptions</p>
         </div>
         <div class="feature-box">
-          <h5>CSV Import and Export</h5>
+          <h3>CSV Import and Export</h3>
           <p>Accounting users can import or export operational data without making spreadsheets the source of truth</p>
         </div>
         <div class="feature-box">
-          <h5>Multi-Company Financial Isolation</h5>
+          <h3>Multi-Company Financial Isolation</h3>
           <p>Multiple companies can operate inside a shared system while financial data stays separated</p>
         </div>
         <div class="feature-box">
-          <h5>Ledger-Oriented Workflow</h5>
+          <h3>Ledger-Oriented Workflow</h3>
           <p>Financial records are structured for review, reconciliation, adjustment, and reporting</p>
         </div>
         <div class="feature-box">
-          <h5>Audit Logs</h5>
+          <h3>Audit Logs</h3>
           <p>Sensitive changes have a clearer history so the team can trace why financial records changed</p>
         </div>
         <div class="feature-box">
-          <h5>Data Repair Support</h5>
+          <h3>Data Repair Support</h3>
           <p>Duplicate and mismatched records can be reviewed and corrected with less risk to production data</p>
         </div>
         <div class="feature-box">
-          <h5>Audit-Ready Reporting</h5>
+          <h3>Audit-Ready Reporting</h3>
           <p>Payroll and finance views are organized so accounting can review records before payout</p>
         </div>
         <div class="feature-box">
-          <h5>Role-Aware Financial Access</h5>
+          <h3>Role-Aware Financial Access</h3>
           <p>Admins, accounting users, managers, and reps see different financial surfaces based on responsibility</p>
         </div>
         <div class="feature-box">
-          <h5>Real-Time Financial Tracking</h5>
+          <h3>Real-Time Financial Tracking</h3>
           <p>Key financial views update from platform data instead of being rebuilt manually at payroll time</p>
         </div>
       </div>
@@ -1014,35 +1023,35 @@ Control layers:
 
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Spreadsheet Dependency Reduced</h5>
+          <h3>Spreadsheet Dependency Reduced</h3>
           <p>Payroll review no longer depends on fragile formulas, private files, and scattered manual notes</p>
         </div>
         <div class="feature-box">
-          <h5>Commission Review Became Structured</h5>
+          <h3>Commission Review Became Structured</h3>
           <p>Finance can review pending payouts through system states instead of rebuilding context from scratch</p>
         </div>
         <div class="feature-box">
-          <h5>Managers Have Real Visibility</h5>
+          <h3>Managers Have Real Visibility</h3>
           <p>Team performance, pending commissions, and rep-level financial context became visible in dashboards</p>
         </div>
         <div class="feature-box">
-          <h5>Financial Data Secured</h5>
+          <h3>Financial Data Secured</h3>
           <p>Each role sees only the financial records it is authorized to review or act on</p>
         </div>
         <div class="feature-box">
-          <h5>Cleaner Payroll Preparation</h5>
+          <h3>Cleaner Payroll Preparation</h3>
           <p>Payroll-ready summaries can be produced from platform data instead of manually assembled exports</p>
         </div>
         <div class="feature-box">
-          <h5>Fewer Manual Calculation Risks</h5>
+          <h3>Fewer Manual Calculation Risks</h3>
           <p>Commission and payout logic became consistent across records, reducing room for formula mistakes</p>
         </div>
         <div class="feature-box">
-          <h5>Bulk Data Operations</h5>
+          <h3>Bulk Data Operations</h3>
           <p>CSV import and export give the finance team flexibility while keeping the platform as the main record</p>
         </div>
         <div class="feature-box">
-          <h5>Multi-Company Control</h5>
+          <h3>Multi-Company Control</h3>
           <p>Separate companies can run finance workflows without cross-company leakage or mixed reporting</p>
         </div>
       </div>

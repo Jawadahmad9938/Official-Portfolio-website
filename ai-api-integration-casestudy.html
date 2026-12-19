@@ -317,7 +317,7 @@
       box-shadow: 0 4px 16px rgba(37, 99, 235, 0.12);
     }
 
-    .feature-box h5 {
+    .feature-box h3 {
       color: #60a5fa;
       font-size: 1rem;
       margin-bottom: 0.4rem;
@@ -711,19 +711,19 @@
       </p>
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Client</h5>
+          <h3>Client</h3>
           <p>A US field-sales startup. Name kept confidential.</p>
         </div>
         <div class="feature-box">
-          <h5>Scale</h5>
+          <h3>Scale</h3>
           <p>A custom CRM with 800+ active users across web and iOS.</p>
         </div>
         <div class="feature-box">
-          <h5>My Role</h5>
+          <h3>My Role</h3>
           <p>Solo developer, end to end. Design, build, security and docs.</p>
         </div>
         <div class="feature-box">
-          <h5>Stack</h5>
+          <h3>Stack</h3>
           <p>Next.js and Supabase, with Postgres row level security.</p>
         </div>
       </div>
@@ -787,19 +787,19 @@
       </p>
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Reps Needed Help Getting In</h5>
+          <h3>Reps Needed Help Getting In</h3>
           <p>New reps tried to sign in before they had an account. Some signed up with a different email than the admin typed. I replaced docs with a visual 4 step guide and linked accounts by code instead of email.</p>
         </div>
         <div class="feature-box">
-          <h5>Managers Had Rules to Remember</h5>
+          <h3>Managers Had Rules to Remember</h3>
           <p>Who can see a rep's sales, who can touch their pay, which rates are locked by admin. I moved those rules into the system. Managers can never edit their own payscale, and seeing sales is a separate permission from touching pay.</p>
         </div>
         <div class="feature-box">
-          <h5>Rules Lived in People's Heads</h5>
+          <h3>Rules Lived in People's Heads</h3>
           <p>Payroll review used to depend on fragile formulas, private files and scattered manual notes. When a rule lives in someone's memory, every new hire, manager and tool has to be trained on it, and every mistake becomes a pay dispute.</p>
         </div>
         <div class="feature-box">
-          <h5>Onboarding Carried a Real Cost</h5>
+          <h3>Onboarding Carried a Real Cost</h3>
           <p>Getting a field org onto new software was a support burden in itself. About four people struggled to train reps and managers, and every rule that stayed outside the system meant more explaining, more questions and more room for error.</p>
         </div>
       </div>
@@ -906,27 +906,27 @@ Human only, never through the API:
       </p>
       <div class="feature-grid">
         <div class="feature-box">
-          <h5>Wrong Pay</h5>
+          <h3>Wrong Pay</h3>
           <p>An agent edits a product or sale date on an approved order, and the pay amount or pay period shifts.</p>
         </div>
         <div class="feature-box">
-          <h5>Overwritten Records</h5>
+          <h3>Overwritten Records</h3>
           <p>A "fix" rewrites a ledger row instead of adding a correction, and the history no longer adds up.</p>
         </div>
         <div class="feature-box">
-          <h5>Duplicate Changes</h5>
+          <h3>Duplicate Changes</h3>
           <p>A retry after a timeout creates the same order or invoice twice.</p>
         </div>
         <div class="feature-box">
-          <h5>Edits to Money Already Paid</h5>
+          <h3>Edits to Money Already Paid</h3>
           <p>A processed order or a paid invoice gets changed after the fact.</p>
         </div>
         <div class="feature-box">
-          <h5>No Trail</h5>
+          <h3>No Trail</h3>
           <p>Nobody can tell who changed what, a person or a bot, or when.</p>
         </div>
         <div class="feature-box">
-          <h5>Blocked by Design</h5>
+          <h3>Blocked by Design</h3>
           <p>Every one of these is blocked in the guarded API. Not by asking the AI to be careful, but by making the wrong action impossible.</p>
         </div>
       </div>
@@ -936,31 +936,31 @@ Human only, never through the API:
       <h2 class="section-title">Results and Proof</h2>
           <div class="feature-grid">
         <div class="feature-box">
-          <h5>Live AI Test Passed</h5>
+          <h3>Live AI Test Passed</h3>
           <p>The client drove the read and write API through Claude in a live session. Data moved between their tools, and the guardrails decided what was allowed. Creating and editing orders worked. Marking anything paid, or editing locked or already paid records, was blocked. Payment allocation stayed with a person.</p>
         </div>
         <div class="feature-box">
-          <h5>Rate limit raised from about 40 to 200 a minute (5x higher)</h5>
+          <h3>Rate limit raised from about 40 to 200 a minute (5x higher)</h3>
           <p>From roughly 37 to 40 reads and writes a minute to up to 200 a minute per agent setup, with no change to the locks or the audit trail.</p>
         </div>
         <div class="feature-box">
-          <h5>One Rule Set, No Back Door</h5>
+          <h3>One Rule Set, No Back Door</h3>
           <p>The app and the API call the same guard helpers, so a lesson learned once protects every path in.</p>
         </div>
         <div class="feature-box">
-          <h5>No Breaking Changes</h5>
+          <h3>No Breaking Changes</h3>
           <p>The read only version and old keys kept working while writes were added.</p>
         </div>
         <div class="feature-box">
-          <h5>Shipped in Small Safe Steps</h5>
+          <h3>Shipped in Small Safe Steps</h3>
           <p>Schema, scope settings, core library with unit tests, products, orders, invoices, and docs last. Each step deployable on its own.</p>
         </div>
         <div class="feature-box">
-          <h5>Support Load Dropped Significantly</h5>
+          <h3>Support Load Dropped Significantly</h3>
           <p>About four people used to struggle to train reps and managers. Now AI handles that training better, through the guarded API and inside the same rules.</p>
         </div>
         <div class="feature-box">
-          <h5>Built Solo</h5>
+          <h3>Built Solo</h3>
           <p>One developer, end to end, on a CRM with 800+ active users.</p>
         </div>
       </div>
@@ -990,19 +990,19 @@ Human only, never through the API:
       <h2 class="section-title">Other Systems I Have Built</h2>
       <div class="feature-grid">
         <div class="feature-box">
-          <h5><a href="salesplateformcasestudy.html">Field Sales CRM</a></h5>
+          <h3><a href="salesplateformcasestudy.html">Field Sales CRM</a></h3>
           <p>A custom sales platform with an iOS app, vendor CSV imports and payroll, from zero to production.</p>
         </div>
         <div class="feature-box">
-          <h5><a href="sales-finance-casestudy.html">Commission Finance Engine</a></h5>
+          <h3><a href="sales-finance-casestudy.html">Commission Finance Engine</a></h3>
           <p>Commission rules, payroll review, ledgers and audit trails on top of field sales data.</p>
         </div>
         <div class="feature-box">
-          <h5><a href="pfcloud-casestudy.html">PFCloud Platform</a></h5>
+          <h3><a href="pfcloud-casestudy.html">PFCloud Platform</a></h3>
           <p>A multi-tenant CRM for a hosting business with billing, provisioning and support.</p>
         </div>
         <div class="feature-box">
-          <h5><a href="casestudy.html">CloudMaster Pro</a></h5>
+          <h3><a href="casestudy.html">CloudMaster Pro</a></h3>
           <p>A production multi-tenant SaaS platform with end to end ownership.</p>
         </div>
       </div>

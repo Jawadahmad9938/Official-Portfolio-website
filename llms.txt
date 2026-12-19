@@ -8,9 +8,29 @@ Proof from that production system, published on this site: 800+ active users, $5
 
 The stack I ship with is Next.js, TypeScript, Supabase and PostgreSQL, and React Native with Expo. Infrastructure runs on US-region cloud by default. I started the field-sales CRM from a blank repo in December 2025, shipped it solo in about six months, and still maintain it in production. I am available for US clients from 9AM to 1PM ET (6AM to 10AM PT). The best first contact is email or WhatsApp, through the links below.
 
+## Common questions
+
+**What does Jawad Ahmad build?**
+I build custom CRM, commission and payroll systems for field sales, door-to-door and home services teams. I work solo, directly with founders, and own the product from the first commit through production and maintenance.
+
+**Who is this for?**
+Field sales organizations replacing commission spreadsheets, ISP and telecom teams tracking vendor payouts, and founders who want one engineer to own the whole product. The custom CRM I maintain has 800+ active users on web and iOS.
+
+**Can you replace spreadsheets for rep commissions and payroll?**
+Yes. The finance layer I built handles commission rules, payscales, holdbacks, payroll approval states and audit logs, and has paid 589 reps across 34 vendors from one ledger, with $5M+ in commissions tracked.
+
+**Can you handle vendor CSV imports from many vendors?**
+Yes. The field sales CRM imports vendor CSV files, reconciles them against rep sales, and tracks holdbacks and splits per vendor, so payroll does not depend on manual spreadsheet matching.
+
+**Can AI tools connect to a payroll system safely?**
+Yes, through a guarded API. AI calls go through the same rules and locks as the app, cannot mark anything paid, and every AI write is kept on a separate audit trail. Approved payroll rows stay locked.
+
+**How do we start, and what does it cost?**
+Start with a free Founder Fit Call (30 to 45 minutes). If it fits, the next step is a 3-week Production Validation Sprint that fixes one broken workflow, starting at $750, followed by monthly product ownership if both sides agree.
+
 ## How I Work
 
-- [How I Work](https://jawadahmad.me/how-i-work.html): Four stages: free Founder Fit Call (30–45 min), Production Validation Sprint (fix one broken workflow in 3 weeks, starting at $750), Mutual Decision, then Monthly Product Ownership scoped by product stage (Starter / Growing / Scaling). Solo engineer voice throughout.
+- [How I Work](https://jawadahmad.me/how-i-work.html): Four stages: free Founder Fit Call (30 to 45 min), Production Validation Sprint (fix one broken workflow in 3 weeks, starting at $750), Mutual Decision, then Monthly Product Ownership scoped by product stage (Starter / Growing / Scaling). Solo engineer voice throughout.
 
 ## Case studies
 
