@@ -94,9 +94,57 @@ body.light-mode .hiw-hero__bg {
   color: var(--hiw-muted);
 }
 
+.hiw-proof {
+  padding: 0 0 2.5rem;
+}
+.hiw-proof__card {
+  padding: 1rem 1rem 1.15rem;
+}
+.hiw-proof__label {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  margin: 0 0 .85rem;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--hiw-muted);
+}
+.hiw-proof__dot {
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: var(--hiw-emerald);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, .18);
+}
+.hiw-proof__figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--hiw-line);
+  background: #0d1117;
+}
+.hiw-proof__img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.hiw-proof__caption {
+  margin: 0;
+  padding: .7rem .9rem;
+  text-align: center;
+  font-size: .82rem;
+  color: var(--hiw-muted);
+  border-top: 1px solid var(--hiw-line);
+}
+@media (max-width: 640px) {
+  .hiw-proof { padding-bottom: 1.75rem; }
+  .hiw-proof__card { padding: .85rem .85rem 1rem; }
+}
+
 .hiw-hero__title {
   margin: 0 0 1rem;
-  max-width: 16ch;
+  max-width: 22em;
   font-family: var(--ui-display, "Poppins", sans-serif);
   font-size: clamp(2.2rem, 5vw, 3.5rem);
   font-weight: 700;
