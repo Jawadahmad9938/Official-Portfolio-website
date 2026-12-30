@@ -4476,10 +4476,13 @@
         linear-gradient(180deg, #f8fbff 0%, #eef4ff 100%); }
     body.light-mode .hero2__bg::after { background-image: linear-gradient(rgba(30, 64, 175, .06) 1px, transparent 1px), linear-gradient(90deg, rgba(30, 64, 175, .06) 1px, transparent 1px); }
     .hero2__inner { width: 100%; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 440px; align-items: center; gap: 72px; }
-    .hero2__eyebrow { white-space: nowrap; display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; padding: 7px 14px 7px 12px; border-radius: 999px; border: 1px solid var(--ui-line); background: rgba(148, 163, 184, .07); color: var(--ui-muted); font-size: .84rem; font-weight: 600; letter-spacing: .02em; line-height: 1.2; }
+    .hero2__eyebrow { white-space: nowrap; display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 22px; padding: 7px 14px 7px 12px; border-radius: 999px; border: 1px solid var(--ui-line); background: rgba(148, 163, 184, .07); color: var(--ui-muted); font-size: .84rem; font-weight: 600; letter-spacing: .02em; line-height: 1.2; }
     body.light-mode .hero2__eyebrow { background: rgba(255, 255, 255, .8); }
     .hero2__sep { opacity: .45; }
-    .hero2__pulse { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 0 rgba(34, 197, 94, .6); animation: ui-pulse 2.4s infinite; }
+    .hero2__eyebrow-item { display: inline-flex; align-items: center; gap: 6px; }
+    .hero2__eyebrow-icon { flex-shrink: 0; color: var(--ui-blue-2, #60a5fa); opacity: .9; }
+    body.light-mode .hero2__eyebrow-icon { color: #1d4ed8; }
+    .hero2__pulse { position: relative; flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 0 rgba(34, 197, 94, .6); animation: ui-pulse 2.4s infinite; }
     @keyframes ui-pulse { 0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, .55); } 70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); } }
     .hero2__title { margin: 0 0 20px; max-width: 12.4em; text-wrap: balance; font: 700 clamp(2.05rem, 1.1rem + 2.9vw, 3.6rem)/1.08 var(--ui-display); letter-spacing: -.025em; color: var(--ui-ink); }
     .hero2__grad { background: linear-gradient(100deg, #60a5fa 0%, #38bdf8 55%, #93c5fd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -4625,11 +4628,19 @@
       <div class="hero2__copy">
         <p class="hero2__eyebrow">
           <span class="hero2__pulse" aria-hidden="true"></span>
-          Jawad Ahmad <span class="hero2__sep" aria-hidden="true">/</span> Forward Deployed Engineer <span class="hero2__sep" aria-hidden="true">/</span> Remote
+          <span class="hero2__eyebrow-item">
+            <svg class="hero2__eyebrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Forward Deployed Engineer
+          </span>
+          <span class="hero2__sep" aria-hidden="true">/</span>
+          <span class="hero2__eyebrow-item">
+            <svg class="hero2__eyebrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Remote
+          </span>
         </p>
         <h1 id="hero-title" class="hero2__title">Commission &amp; Payroll Software Developer for <span class="hero2__grad">Field Sales Teams</span></h1>
         <p class="hero2__lede">
-          I embed with your ops team and fix how your sales, commissions, payroll and daily operations actually run. Either I build a custom CRM that lets 2 or 3 people do the work of a whole back office, or I upgrade the system you already have so your team gets better results from it. Field sales is where I proved it: 800+ reps run by a 2 to 3 person ops team.
+          I embed with your ops team and fix how your sales, commissions, payroll and daily operations actually run. Either I build a custom CRM that lets 2 or 3 people do the work of a whole back office, or I upgrade the system you already have so your team gets better results from it. Field sales is where I proved it: 800+ active users, run by a 2 to 3 person ops team.
         </p>
         <div class="hero2__ctas">
           <a href="https://wa.me/923011414134?text=Hi%20Jawad%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project."
@@ -4644,7 +4655,7 @@
           <li><strong>800+</strong><span>active users</span></li>
           <li><strong>200+</strong><span>web PRs merged</span></li>
           <li><strong>60+</strong><span>iOS PRs merged</span></li>
-          <li><strong>Since Dec 2025</strong><span>still owning it</span></li>
+          <li><strong>4+ years</strong><span>building software</span></li>
         </ul>
       </div>
 
@@ -4662,7 +4673,7 @@
             fetchpriority="high" decoding="async" />
           <div class="pcard__caption">
             <span class="pcard__cap-name">Jawad Ahmad</span>
-            <span class="pcard__cap-stack">800+ reps run by a 2 to 3 person ops team</span>
+            <span class="pcard__cap-stack">800+ active users, run by a 2 to 3 person ops team</span>
           </div>
         </div>
         <div class="fbadge fbadge--reps"><span class="fbadge__live" aria-hidden="true"></span><span><b>800+ active users</b></span></div>
