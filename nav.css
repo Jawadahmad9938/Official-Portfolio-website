@@ -42,7 +42,7 @@ body.light-mode .sn::before { background: linear-gradient(to bottom, rgba(245, 2
 .sn__avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px rgba(96, 165, 250, .55), 0 0 0 5px rgba(59, 130, 246, .14); }
 .sn__brandtext { display: flex; flex-direction: column; line-height: 1.15; }
 .sn__name { font: 700 1rem var(--ui-display); letter-spacing: -.01em; color: var(--ui-ink); }
-.sn__role { font-size: .74rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ui-muted); }
+.sn__role { font-size: .72rem; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--ui-muted); max-width: 22ch; line-height: 1.25; }
 .sn__links { margin-left: auto; }
 .sn__links ul { display: flex; align-items: center; gap: 2px; list-style: none; margin: 0; padding: 0; }
 .sn__links a { position: relative; display: block; padding: 8px 13px; border-radius: 999px; font-size: .92rem; font-weight: 600; color: var(--ui-muted); transition: color .2s ease, background-color .2s ease; }
@@ -96,7 +96,7 @@ body.light-mode .sn__drawer-links a[aria-current] { color: #1d4ed8; }
   .sn__inner { padding: 0 16px; gap: 10px; }
   .sn__cv { display: none; }
   .sn__icon-btn { width: 44px; height: 44px; padding: 0; }
-  .sn__role { font-size: .68rem; }
+  .sn__role { font-size: .6rem; letter-spacing: .02em; max-width: 18ch; }
 }
 
 /* ---------- buttons ---------- */

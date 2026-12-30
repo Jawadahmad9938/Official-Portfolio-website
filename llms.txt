@@ -1,8 +1,8 @@
 # Jawad Ahmad
 
-> I am a remote product engineer. I build custom CRM, commission, and payroll systems for US field sales, door-to-door, and home services teams. I work as a solo builder, directly with founders, and I own the product from the first commit through production.
+> I am a remote forward deployed engineer. I embed with ops teams and fix how sales, commissions, payroll and daily operations actually run. Either I build a lean custom CRM that lets 2 or 3 people do the work of a whole back office, or I upgrade the system a team already runs, including a guarded API and safe AI layer. Field sales is where I proved it. I work as a solo builder, directly with founders, and I own the product from the first commit through production.
 
-I currently maintain a custom CRM I built for a US field sales company, 800+ active users, on web and iOS. The system encodes that company's own pay rules: payscales, splits, holdbacks, vendor CSV imports, payroll review, and a lock after payroll runs so paid history cannot be rewritten. I also built a guarded API so AI tools and other software can read and write behind those same locks. A submitted sale is not automatically payable. Records move through review, approval, and payroll, then lock. I do not replace a founder's existing CRM or field service software unless that is the brief. I build the pay and sales layer next to what they already run.
+I currently maintain a custom CRM I built for a US field sales company, 800+ active users, on web and iOS. The system encodes that company's own pay rules: payscales, splits, holdbacks, vendor CSV imports, payroll review, and a lock after payroll runs so paid history cannot be rewritten. I also built a guarded API so AI tools and other software can read and write behind those same locks. A submitted sale is not automatically payable. Records move through review, approval, and payroll, then lock. When a team already has a CRM or field service system, I keep that system and improve it: missing APIs, broken workflows, and a safe AI layer. When they need a new ops system, I build a lean custom CRM around how they actually work. I have 4+ years building software.
 
 Proof from that production system, published on this site: 800+ active users, $5M+ in commissions tracked, 589 reps paid across 34 vendors, and an iOS app live on the App Store. Imports that used to take 10 to 12 minutes now process 6,000+ records in under a minute. On busy days the field app takes 100+ sales, with peaks of 150 to 180 across all reps.
 
@@ -11,19 +11,19 @@ The stack I ship with is Next.js, TypeScript, Supabase and PostgreSQL, and React
 ## Common questions
 
 **What does Jawad Ahmad build?**
-I build custom CRM, commission and payroll systems for field sales, door-to-door and home services teams. I work solo, directly with founders, and own the product from the first commit through production and maintenance.
+I build custom CRM, commission and payroll systems for field sales, door-to-door and home services teams, and I improve the systems founders already run. I work solo, directly with founders, and own the product from the first commit through production and maintenance.
 
 **Who is this for?**
-Field sales organizations replacing commission spreadsheets, ISP and telecom teams tracking vendor payouts, and founders who want one engineer to own the whole product. The custom CRM I maintain has 800+ active users on web and iOS.
+Any business whose ops team is stuck in manual work. Field sales teams in fiber, solar, pest control and roofing come first, along with SaaS owners and service companies that already run their own CRM, commission or billing system and want one engineer to own the result. The custom CRM I maintain has 800+ active users on web and iOS.
 
 **Can you replace spreadsheets for rep commissions and payroll?**
-Yes. The finance layer I built handles commission rules, payscales, holdbacks, payroll approval states and audit logs, and has paid 589 reps across 34 vendors from one ledger, with $5M+ in commissions tracked.
+Yes. The finance layer I built handles commission rules, payscales, holdbacks, payroll approval states and audit logs, and has paid 589 reps across 34 vendors, with $5M+ in commissions tracked.
 
 **Can you handle vendor CSV imports from many vendors?**
 Yes. The field sales CRM imports vendor CSV files, reconciles them against rep sales, and tracks holdbacks and splits per vendor, so payroll does not depend on manual spreadsheet matching.
 
 **Can AI tools connect to a payroll system safely?**
-Yes, through a guarded API. AI calls go through the same rules and locks as the app, cannot mark anything paid, and every AI write is kept on a separate audit trail. Approved payroll rows stay locked.
+Yes. I add a guarded API to the system you already use, so you keep it. AI calls go through the same rules and locks as the app, cannot mark anything paid, and every AI write is kept on a separate audit trail. Approved payroll rows stay locked.
 
 **How do we start, and what does it cost?**
 Start with a free Founder Fit Call (30 to 45 minutes). If it fits, the next step is a 3-week Production Validation Sprint that fixes one broken workflow, starting at $750, followed by monthly product ownership if both sides agree.
@@ -35,7 +35,7 @@ Start with a free Founder Fit Call (30 to 45 minutes). If it fits, the next step
 ## Case studies
 
 - [Field Sales CRM and Commission Platform](https://jawadahmad.me/salesplateformcasestudy.html): Custom field sales CRM, built solo in about 6 months for a US ISP field sales operation. Four role dashboards (Admin, Accounting, Manager, Rep), vendor CSV imports, AI photo-to-form OCR, payroll automation, and 800+ active users.
-- [Commission and Payroll Automation](https://jawadahmad.me/sales-finance-casestudy.html): The finance layer on the same CRM. Commission rules, holdbacks, payroll approval states, ledger records, audit logs on financial writes, and multi-company isolation. 589 reps and 34 vendors paid from one ledger, with $5M+ in commissions tracked.
+- [Commission and Payroll Automation](https://jawadahmad.me/sales-finance-casestudy.html): The finance layer on the same CRM. Commission rules, holdbacks, payroll approval states, ledger records, audit logs on financial writes, and multi-company isolation. 589 reps and 34 vendors paid, with $5M+ in commissions tracked.
 - [Safe AI Integration for a Pay System](https://jawadahmad.me/ai-api-integration-casestudy.html): A guarded API so AI agents and other tools can use the live CRM without breaking payroll. The API shares the same locks as the app, cannot mark anything paid, and keeps API writes on a separate audit trail. Rate limits were raised from about 40 to 200 reads and writes a minute per agent setup. Tested live through Claude.
 - [iOS Field App with Offline Sync](https://jawadahmad.me/ios-offline-sync-casestudy.html): iPhone app for field reps, live on the App Store. Sales are saved on the device first and sync when signal returns. The server decides what is valid, and a sale stays pending until an admin reviews it. 60+ iOS pull requests, built solo. From Nov 1 to Nov 20, 2026, 1,500+ sales were reported through the app.
 
@@ -45,7 +45,7 @@ Start with a free Founder Fit Call (30 to 45 minutes). If it fits, the next step
 - [About](https://jawadahmad.me/#About): Background, education, and the stack I ship with.
 - [Services](https://jawadahmad.me/#Services): Custom CRM for field sales teams, commission and payroll automation, and the Production Validation Sprint.
 - [Production systems](https://jawadahmad.me/#Projects): Live products I own and maintain.
-- [Who I build for](https://jawadahmad.me/#WhoIBuildFor): Field sales teams replacing commission spreadsheets, ISP and telecom payout tracking, and founders who want one engineer to own the product.
+- [Who I build for](https://jawadahmad.me/#WhoIBuildFor): Ops teams stuck in manual work. Field sales in fiber, solar, pest control and roofing come first, along with SaaS owners and service companies that already run a CRM, commission or billing system and want one engineer to own the result.
 - [Contact](https://jawadahmad.me/#Contact): Email [jawadahmad9938@gmail.com](mailto:jawadahmad9938@gmail.com), or [WhatsApp](https://wa.me/923011414134).
 - [CV](https://jawadahmad.me/Jawad%20Ahmad%20CV.pdf): Resume PDF, linked as published on the site.
 
