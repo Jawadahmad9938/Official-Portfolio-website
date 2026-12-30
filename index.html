@@ -4525,8 +4525,8 @@
     }
     @media (max-width: 899px) {
       .hero2 { min-height: 0; padding: calc(var(--ui-nav-h) + 24px) 20px 64px; }
-      .hero2__inner { grid-template-columns: 1fr; gap: 44px; }
-      .hero2__eyebrow { margin-bottom: 16px; font-size: .78rem; padding: 6px 12px 6px 10px; gap: 8px; }
+      .hero2__inner { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+      .hero2__eyebrow { white-space: normal; max-width: 100%; margin-bottom: 16px; font-size: .78rem; padding: 6px 12px 6px 10px; gap: 8px; }
       .hero2__title { max-width: 12.4em; margin-bottom: 14px; letter-spacing: -.02em; }
       .hero2__lede { font-size: 1rem; line-height: 1.6; margin-bottom: 22px; }
       .hero2__ctas { margin-bottom: 26px; gap: 10px; }
@@ -4567,7 +4567,7 @@
       <img class="sn__avatar" src="img/hero/jawad-avatar-128.webp" alt="" width="40" height="40" decoding="async" />
       <span class="sn__brandtext">
         <span class="sn__name">Jawad Ahmad</span>
-        <span class="sn__role">Product Engineer</span>
+        <span class="sn__role">Forward Deployed Engineer</span>
       </span>
     </a>
     <nav class="sn__links" aria-label="Main navigation">
@@ -4625,12 +4625,11 @@
       <div class="hero2__copy">
         <p class="hero2__eyebrow">
           <span class="hero2__pulse" aria-hidden="true"></span>
-          Jawad Ahmad <span class="hero2__sep" aria-hidden="true">/</span> Product Engineer <span class="hero2__sep" aria-hidden="true">/</span> Remote
+          Jawad Ahmad <span class="hero2__sep" aria-hidden="true">/</span> Forward Deployed Engineer <span class="hero2__sep" aria-hidden="true">/</span> Remote
         </p>
         <h1 id="hero-title" class="hero2__title">Commission &amp; Payroll Software Developer for <span class="hero2__grad">Field Sales Teams</span></h1>
         <p class="hero2__lede">
-          I build custom CRM, commission and payroll systems, vendor CSV imports and iOS apps, and I own the product
-          from the first commit to launch. I work directly with a US startup founder, with no middleman.
+          I embed with your ops team and fix how your sales, commissions, payroll and daily operations actually run. Either I build a custom CRM that lets 2 or 3 people do the work of a whole back office, or I upgrade the system you already have so your team gets better results from it. Field sales is where I proved it: 800+ reps run by a 2 to 3 person ops team.
         </p>
         <div class="hero2__ctas">
           <a href="https://wa.me/923011414134?text=Hi%20Jawad%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project."
@@ -4663,7 +4662,7 @@
             fetchpriority="high" decoding="async" />
           <div class="pcard__caption">
             <span class="pcard__cap-name">Jawad Ahmad</span>
-            <span class="pcard__cap-stack">Next.js · TypeScript · Supabase · iOS</span>
+            <span class="pcard__cap-stack">800+ reps run by a 2 to 3 person ops team</span>
           </div>
         </div>
         <div class="fbadge fbadge--reps"><span class="fbadge__live" aria-hidden="true"></span><span><b>800+ active users</b></span></div>
@@ -4814,12 +4813,12 @@
         <article class="hiw2-strip__card" role="listitem">
           <span class="hiw2-strip__num">01</span>
           <h3 class="hiw2-strip__title">Founder Fit Call</h3>
-          <p class="hiw2-strip__desc">Free, 30–45 min. I learn your business and the bottleneck, and we see if there is mutual fit.</p>
+          <p class="hiw2-strip__desc">Free, 30 to 45 min. I learn how your ops team runs sales, commissions and payroll, find where that work breaks, and we see if there is mutual fit.</p>
         </article>
         <article class="hiw2-strip__card hiw2-strip__card--featured" role="listitem">
           <span class="hiw2-strip__num">02</span>
           <h3 class="hiw2-strip__title">Production Validation Sprint</h3>
-          <p class="hiw2-strip__desc">3 weeks. I solve one meaningful production problem and you see working software every week. Starting at $750.</p>
+          <p class="hiw2-strip__desc">3 weeks. I work with your ops team on one meaningful problem in your current workflow, ship the fix to production, and you see working software every week. Starting at $750.</p>
         </article>
         <article class="hiw2-strip__card" role="listitem">
           <span class="hiw2-strip__num">03</span>
@@ -4829,7 +4828,7 @@
         <article class="hiw2-strip__card" role="listitem">
           <span class="hiw2-strip__num">04</span>
           <h3 class="hiw2-strip__title">Product Ownership</h3>
-          <p class="hiw2-strip__desc">Monthly ownership. I stay responsible for the product as it grows.</p>
+          <p class="hiw2-strip__desc">Monthly ownership. I stay responsible for your CRM, commissions and payroll system as your team and vendors change.</p>
         </article>
       </div>
 
@@ -5523,10 +5522,7 @@
           ask
           for, I build what your business needs to grow.
           <br><br>
-          Using <strong>Next.js, TypeScript, PostgreSQL, and Supabase</strong>, I manage the entire product development
-          cycle. Whether it's complex backend logic in Java or Node.js or a fast, modern frontend, I make sure the
-          result
-          is secure, stable, and ready to handle your users.
+          I work inside your business, not from a ticket queue. I learn how your team runs payroll and ops, find where the work actually breaks, and own the fix in production, whether that means a new system or a better version of the one you have.
         </p>
       </div>
     </div>
@@ -5544,8 +5540,7 @@
           <li style="padding: 0.6rem 0; padding-left: 2rem; position: relative; margin-bottom: 0.5rem;">
             <span style="position: absolute; left: 0; color: #10b981; font-weight: bold; font-size: 1.2rem;"
               aria-hidden="true">✓</span>
-            <strong>Built for Scale:</strong> Your system is designed for growth from day one using modern tools like
-            Next.js and Supabase.
+            <strong>Built on What You Run:</strong> I improve your existing CRM and workflows as you add reps and vendors, so you do not need a rebuild unless you want one.
           </li>
           <li style="padding: 0.6rem 0; padding-left: 2rem; position: relative; margin-bottom: 0.5rem;">
             <span style="position: absolute; left: 0; color: #10b981; font-weight: bold; font-size: 1.2rem;"
@@ -5600,11 +5595,9 @@
           <div class="spec-icon">
             <i class="fas fa-magic" aria-hidden="true"></i>
           </div>
-          <h3 class="spec-title">Manual Work to Automation</h3>
+          <h3 class="spec-title">Need a new system? Build it lean</h3>
           <p class="spec-description">
-            Free yourself from manual tasks and broken spreadsheets. I build automated systems and custom CRMs that
-            handle
-            financial math, role permissions, and reporting as your business scales.
+            If your team runs on spreadsheets and manual checks, I build a custom CRM and ops flow around how you really work: commission math, permissions, approvals, billing and reporting. The goal is simple: work that needs 10 people today needs 2 or 3.
           </p>
           <div class="spec-features">
             <div class="feature-item">
@@ -5613,7 +5606,7 @@
             </div>
             <div class="feature-item">
               <i class="fas fa-check" aria-hidden="true"></i>
-              <span>Architecture for Scalability</span>
+              <span>Safe AI on Your Existing CRM</span>
             </div>
             <div class="feature-item">
               <i class="fas fa-check" aria-hidden="true"></i>
@@ -5622,8 +5615,7 @@
           </div>
           <div class="spec-example excel-example">
             <strong>Key Result:</strong>
-            <span>Replacing manual legacy systems with cloud-based SaaS, leading to measurable business and revenue
-              growth.</span>
+            <span>One ledger paid 589 reps across 34 vendors and tracked $5M+ in commissions.</span>
           </div>
         </div>
 
@@ -5632,10 +5624,9 @@
           <div class="spec-icon">
             <i class="fas fa-cloud" aria-hidden="true"></i>
           </div>
-          <h3 class="spec-title">Production SaaS Platforms</h3>
+          <h3 class="spec-title">Already have a system? Make it work harder</h3>
           <p class="spec-description">
-            Full responsibility for your business-critical SaaS. I build platforms that handle customer operations,
-            billing, and revenue with a focus on stability.
+            If you already have a CRM, SaaS product or commission system but your team still struggles, you keep it. I work inside it, fix the workflows that break, build the API it is missing, and add a safe AI layer so your team asks instead of clicking.
           </p>
           <div class="spec-features">
             <div class="feature-item">
@@ -5684,14 +5675,14 @@
           </div>
           <div class="spec-example management-example">
             <strong>Focus Areas:</strong>
-            <span>Hosting companies, SaaS businesses, and service providers needing operational automation</span>
+            <span>Field sales teams, SaaS owners, and service providers automating the operations they already run</span>
           </div>
         </div>
 
       </div>
 
       <div class="specialization-cta">
-        <h3>Need a System Built for Real Load?</h3>
+        <h3>New system or existing one, which do you need?</h3>
         <p>
           I specialize in these high-stakes, business-critical environments. If your current manual setup is holding
           back
@@ -7452,7 +7443,7 @@
         </article>
         <article class="faq2__item">
           <h3 class="faq2__q">Who is this for?</h3>
-          <p class="faq2__a">Field sales organizations replacing commission spreadsheets, ISP and telecom teams tracking vendor payouts, and founders who want one engineer to own the whole product. The custom CRM I maintain has 800+ active users on web and iOS. See the <a href="salesplateformcasestudy.html">field sales CRM case study</a>.</p>
+          <p class="faq2__a">Any business whose ops team is stuck in manual work. Field sales teams in fiber, solar, pest control and roofing come first, along with SaaS owners and service companies that already run their own CRM, commission or billing system and want one engineer to own the result. The custom CRM I maintain has 800+ active users on web and iOS. See the <a href="salesplateformcasestudy.html">field sales CRM case study</a>.</p>
         </article>
         <article class="faq2__item">
           <h3 class="faq2__q">Can you replace spreadsheets for rep commissions and payroll?</h3>
@@ -7464,7 +7455,7 @@
         </article>
         <article class="faq2__item">
           <h3 class="faq2__q">Can AI tools connect to a payroll system safely?</h3>
-          <p class="faq2__a">Yes, through a guarded API. AI calls go through the same rules and locks as the app, cannot mark anything paid, and every AI write is kept on a separate audit trail. Approved payroll rows stay locked. Read the <a href="ai-api-integration-casestudy.html">safe AI integration case study</a>.</p>
+          <p class="faq2__a">Yes. I add a guarded API to the system you already use, so you keep it. AI calls go through the same rules and locks as the app, cannot mark anything paid, and every AI write is kept on a separate audit trail. Approved payroll rows stay locked. Read the <a href="ai-api-integration-casestudy.html">safe AI integration case study</a>.</p>
         </article>
         <article class="faq2__item">
           <h3 class="faq2__q">How do we start, and what does it cost?</h3>
@@ -7667,7 +7658,7 @@
           <span class="logo-text">Jawad Ahmad</span>
         </div>
         <p class="brand-tagline">
-          Full-stack product engineer building custom CRM, commission, and payroll systems for field sales teams.
+          Forward deployed engineer for ops-heavy businesses, proven in field sales.
         </p>
 
         <div class="contact-info">
@@ -7717,10 +7708,10 @@
         <h4>Work With Me</h4>
         <ul class="footer-links">
           <li><a href="how-i-work.html">How I Work</a></li>
-          <li><a href="index.html#Contact">Book a Strategy Call</a></li>
+          <li><a href="index.html#Contact">Book a Founder Fit Call</a></li>
           <li><a href="Jawad Ahmad CV.pdf" download>Download Business Profile</a></li>
           <li><a href="salesplateformcasestudy.html">View Case Studies</a></li>
-          <li><a href="index.html#Contact">Request Custom Quote</a></li>
+          <li><a href="index.html#Contact">Discuss Your Workflow</a></li>
         </ul>
 
         <div class="client-cta">
@@ -7790,7 +7781,7 @@
           <a href="sitemap.html">Sitemap</a>
         </div>
         <p class="copyright">
-          © 2026 Jawad Ahmad. Full-stack product engineer for field sales teams.
+          © 2026 Jawad Ahmad. Forward deployed engineer for ops-heavy businesses, proven in field sales.
         </p>
       </div>
     </div>
