@@ -17,7 +17,7 @@ I build custom CRM, commission and payroll systems for field sales, door-to-door
 Any business whose ops team is stuck in manual work. Field sales teams in fiber, solar, pest control and roofing come first, along with SaaS owners and service companies that already run their own CRM, commission or billing system and want one engineer to own the result. The custom CRM I maintain has 800+ active users on web and iOS.
 
 **Can you replace spreadsheets for rep commissions and payroll?**
-Yes. The finance layer I built handles commission rules, payscales, holdbacks, payroll approval states and audit logs, and has paid 589 reps across 34 vendors from one ledger, with $5M+ in commissions tracked.
+Yes. The finance layer I built handles commission rules, payscales, holdbacks, payroll approval states and audit logs, and has paid 589 reps across 34 vendors, with $5M+ in commissions tracked.
 
 **Can you handle vendor CSV imports from many vendors?**
 Yes. The field sales CRM imports vendor CSV files, reconciles them against rep sales, and tracks holdbacks and splits per vendor, so payroll does not depend on manual spreadsheet matching.
@@ -35,7 +35,7 @@ Start with a free Founder Fit Call (30 to 45 minutes). If it fits, the next step
 ## Case studies
 
 - [Field Sales CRM and Commission Platform](https://jawadahmad.me/salesplateformcasestudy.html): Custom field sales CRM, built solo in about 6 months for a US ISP field sales operation. Four role dashboards (Admin, Accounting, Manager, Rep), vendor CSV imports, AI photo-to-form OCR, payroll automation, and 800+ active users.
-- [Commission and Payroll Automation](https://jawadahmad.me/sales-finance-casestudy.html): The finance layer on the same CRM. Commission rules, holdbacks, payroll approval states, ledger records, audit logs on financial writes, and multi-company isolation. 589 reps and 34 vendors paid from one ledger, with $5M+ in commissions tracked.
+- [Commission and Payroll Automation](https://jawadahmad.me/sales-finance-casestudy.html): The finance layer on the same CRM. Commission rules, holdbacks, payroll approval states, ledger records, audit logs on financial writes, and multi-company isolation. 589 reps and 34 vendors paid, with $5M+ in commissions tracked.
 - [Safe AI Integration for a Pay System](https://jawadahmad.me/ai-api-integration-casestudy.html): A guarded API so AI agents and other tools can use the live CRM without breaking payroll. The API shares the same locks as the app, cannot mark anything paid, and keeps API writes on a separate audit trail. Rate limits were raised from about 40 to 200 reads and writes a minute per agent setup. Tested live through Claude.
 - [iOS Field App with Offline Sync](https://jawadahmad.me/ios-offline-sync-casestudy.html): iPhone app for field reps, live on the App Store. Sales are saved on the device first and sync when signal returns. The server decides what is valid, and a sale stays pending until an admin reviews it. 60+ iOS pull requests, built solo. From Nov 1 to Nov 20, 2026, 1,500+ sales were reported through the app.
 
